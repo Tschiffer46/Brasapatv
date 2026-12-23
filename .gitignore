@@ -1,0 +1,10 @@
+.DS_Store
+node_modules/
+/build/
+ios/build/
+DerivedData/
+xcuserdata/
+*.ipa
+*.p8
+*.p12
+*.mobileprovision
