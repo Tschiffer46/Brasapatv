@@ -11,3 +11,7 @@ xcuserdata/
 
 # Sätts ihop ur media/ av scripts/join-media.sh
 ios/Brasa/brasa-4k.mp4
+
+# Namnen på strumporna och tomtarna: repot är publikt
+names.txt
+tomtar.txt
