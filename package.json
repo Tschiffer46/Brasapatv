@@ -1,0 +1,6 @@
+{
+  "name": "brasa",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Julbrasa för Apple TV. Finns bara för att EAS Build kräver en package.json; appen är ren Swift."
+}
