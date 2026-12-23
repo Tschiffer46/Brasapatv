@@ -14,9 +14,12 @@ ligger i appen. Öppna appen, så brinner det tills du stänger den.
 | Appen (SwiftUI, tvOS 16 och senare) | `ios/Brasa/` |
 | Xcode-projektet, genereras utan Mac | `scripts/make-project.rb` |
 | Ikon och toppbild, ritas ur en bildruta | `scripts/make-assets.py` |
+| 4K-filmen i delar (GitHubs gräns är 100 MB), sätts ihop vid bygget | `media/`, `scripts/join-media.sh` |
 | Så gjordes filmen | `scripts/video/` |
 | Bygget för TestFlight | `eas.json`, `.eas/build/brasa-tvos.yml` |
 | Provkörning i simulator med skärmbilder | `.github/workflows/simulator.yml` |
+
+Kör `scripts/join-media.sh` före `make-project.rb` eller Xcode, annars saknas 4K-filmen.
 
 Appen har `brasa-4k.mp4` (HEVC, 10 bitar) för Apple TV 4K och `brasa-1080.mp4`
 (H.264) för Apple TV HD och 1080p-tv. Den väljer själv.

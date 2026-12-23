@@ -1,0 +1,51 @@
+# Builds the app for the Apple TV simulator and takes screenshots of it, so a
+# change can be looked at without a Mac. No secrets, no signing: the build for
+# TestFlight is made by EAS (see README).
+name: Simulator
+
+on:
+  push:
+    paths: ['ios/**', '.github/workflows/simulator.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  run:
+    runs-on: macos-15
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: scripts/join-media.sh
+      - name: Build
+        run: |
+          set -o pipefail
+          xcodebuild -version
+          xcodebuild -project ios/Brasa.xcodeproj -scheme Brasa -configuration Release \
+            -sdk appletvsimulator -destination 'generic/platform=tvOS Simulator' \
+            -derivedDataPath build CODE_SIGNING_ALLOWED=NO build | tail -60
+      - name: Run and take screenshots
+        run: |
+          set -e
+          id=$(xcrun simctl list devices available -j | python3 -c "
+          import json, sys
+          d = json.load(sys.stdin)['devices']
+          tv = [x for k, v in d.items() if 'tvOS' in k for x in v if '4K' in x['name']]
+          print(tv[-1]['udid'])")
+          xcrun simctl boot "$id"
+          xcrun simctl bootstatus "$id" -b
+          xcrun simctl install "$id" build/Build/Products/Release-appletvsimulator/Brasa.app
+          xcrun simctl launch "$id" se.agiletransition.brasa
+          mkdir shots
+          # 100 s: past the end of the 82 s loop.
+          for s in 5 15 95 100; do
+            while [ $SECONDS -lt $s ]; do sleep 1; done
+            xcrun simctl io "$id" screenshot "shots/$s.png"
+          done
+          xcrun simctl spawn "$id" launchctl list | grep brasa
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: shots
+          path: shots

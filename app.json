@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "Brasa",
+    "slug": "brasa",
+    "owner": "tschiffer46",
+    "version": "1.0.0",
+    "platforms": [
+      "ios"
+    ],
+    "ios": {
+      "bundleIdentifier": "se.agiletransition.brasa"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "cb348816-f3ac-4e8d-86e3-369334eb7006"
+      }
+    }
+  }
+}

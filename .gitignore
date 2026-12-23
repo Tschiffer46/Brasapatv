@@ -8,3 +8,6 @@ xcuserdata/
 *.p8
 *.p12
 *.mobileprovision
+
+# Sätts ihop ur media/ av scripts/join-media.sh
+ios/Brasa/brasa-4k.mp4
