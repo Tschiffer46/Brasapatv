@@ -11,6 +11,10 @@ on:
 permissions:
   contents: read
 
+concurrency:
+  group: simulator-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   run:
     runs-on: macos-15
@@ -37,6 +41,8 @@ jobs:
           xcrun simctl bootstatus "$id" -b
           xcrun simctl install "$id" build/Build/Products/Release-appletvsimulator/Brasa.app
           xcrun simctl launch "$id" se.agiletransition.brasa
+          # Counted from the launch, not from the start of the boot.
+          SECONDS=0
           mkdir shots
           # 100 s: past the end of the 82 s loop.
           for s in 5 15 95 100; do
