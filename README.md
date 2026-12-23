@@ -17,6 +17,7 @@ ligger i appen. Öppna appen, så brinner det tills du stänger den.
 | 4K-filmen i delar (GitHubs gräns är 100 MB), sätts ihop vid bygget | `media/`, `scripts/join-media.sh` |
 | Så gjordes filmen | `scripts/video/` |
 | Julstrumporna med namn (ingår inte i filmen här) | `scripts/strumpor/` |
+| Tomtarna med namn på luvorna (ingår inte i filmen här) | `scripts/tomtar/` |
 | Bygget för TestFlight | `eas.json`, `.eas/build/brasa-tvos.yml` |
 | Provkörning i simulator med skärmbilder | `.github/workflows/simulator.yml` |
 
