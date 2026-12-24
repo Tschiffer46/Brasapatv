@@ -24,9 +24,18 @@ jobs:
         run: |
           sudo rm -rf /Library/Developer/CoreSimulator/Volumes/visionOS* /Applications/Xcode_26* || true
           df -h / | tail -1
-          xcodebuild -downloadPlatform tvOS -buildVersion 16.4 | tail -3
-          xcodebuild -downloadPlatform iOS -buildVersion 16.4 | tail -3
-          xcrun simctl list runtimes
+          # The first call on a fresh machine can fail with "Unable to connect to
+          # simulator", so the service is woken up and the download tried again.
+          xcrun simctl list runtimes > /dev/null
+          for system in tvOS iOS; do
+            for try in 1 2 3; do
+              xcodebuild -downloadPlatform $system -buildVersion 16.4 > download.log 2>&1 || true
+              tr '\r' '\n' < download.log | tail -2
+              xcrun simctl list runtimes | grep "^$system 16" && break
+              sleep 20
+            done
+          done
+          xcrun simctl list runtimes | grep -c ' 16\.' | grep -qx 2
       - run: scripts/test-films.sh
       - name: Build
         run: scripts/build-simulators.sh
