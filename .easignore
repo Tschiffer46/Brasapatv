@@ -1,0 +1,18 @@
+# What is sent to EAS. As .gitignore, but the films have to come along.
+.git
+node_modules/
+build/
+ios/build/
+DerivedData/
+media/
+tests/
+shots/
+docs/
+*.ipa
+*.p8
+*.p12
+*.mobileprovision
+names.txt
+tomtar.txt
+nissar.txt
+banderoll.txt

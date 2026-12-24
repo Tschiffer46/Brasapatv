@@ -3,8 +3,8 @@ build:
   steps:
     - eas/checkout
     - run:
-        name: Sätt ihop 4K-filmen
-        command: scripts/join-media.sh
+        name: Kontrollera filmerna
+        command: scripts/check-films.sh
     - eas/configure_ios_credentials
     - eas/configure_ios_version
     - eas/generate_gymfile_from_template:

@@ -64,9 +64,9 @@ fragment float4 labelFragment(Point in [[stage_in]], constant LabelUniforms &u [
     float seen = (u.alwaysInSight ? 1.0 : vis.sample(soft, in.uv).r) * u.ink.w;
     // The same steps as when the film was made: colour times light, a soft
     // shoulder, and the glow of the flames spilling over the edge.
-    float thread = t.b / max(t.a, 0.001);
+    float shine = t.b / max(t.a, 0.001);
     // 0.023 is the wool's sheen, light that bounces off without taking the colour.
-    float3 c = (toLinear(u.ink.rgb * thread) + 0.023) * l.rgb * l.rgb * 8.0;
+    float3 c = (toLinear(u.ink.rgb * shine) + 0.023) * l.rgb * l.rgb * 8.0;
     c = c / (1.0 + 0.35 * c);
     c = pow(c, 1.0 / 2.2);
     c = 1.0 - (1.0 - c) * (1.0 - 0.42 * l.a);
