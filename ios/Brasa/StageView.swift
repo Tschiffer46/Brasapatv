@@ -34,7 +34,7 @@ final class StageUIView: UIView {
         let track: LabelTrack
     }
     private var reel: Reel?                 // on screen
-    private var next: Reel?                 // being made ready
+    private var upcoming: Reel?                 // being made ready
     private var wanted: String?
 
     private enum Curtain { case open, closing(CFTimeInterval), opening(CFTimeInterval) }
@@ -155,7 +155,7 @@ final class StageUIView: UIView {
         // The next film takes over with its first picture, not before: until
         // then there is nothing to show.
         let cut = reel == nil || wanted == Moment.Film.jubel.rawValue
-        if let made = next, made.name == wanted, cut || closed, let picture = made.player.picture(at: link.targetTimestamp),
+        if let made = upcoming, made.name == wanted, cut || closed, let picture = made.player.picture(at: link.targetTimestamp),
            let film = textures(picture.buffer) {
             if !cut || reel == nil {
                 curtain = .opening(now)
