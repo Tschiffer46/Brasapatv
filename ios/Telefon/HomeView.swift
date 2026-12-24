@@ -65,7 +65,7 @@ struct HomeView: View {
         Button { connecting = true } label: {
             HStack(spacing: 10) {
                 Circle().fill(link.status == .connected ? Color.green : Look.ember).frame(width: 10, height: 10)
-                Text(statusText).foregroundColor(Look.text)
+                Text(statusText).foregroundColor(Look.text).lineLimit(1).truncationMode(.middle)
                 Spacer()
                 Image(systemName: "chevron.right").font(.footnote.weight(.semibold)).foregroundColor(Look.quiet)
             }

@@ -35,7 +35,7 @@ final class CelebrationView: UIView {
         confetti.emitterPosition = CGPoint(x: bounds.midX, y: -30)
         confetti.emitterSize = CGSize(width: bounds.width, height: 1)
         rockets.emitterPosition = CGPoint(x: bounds.midX, y: bounds.height * 0.86)
-        rockets.emitterSize = CGSize(width: bounds.width * 0.55, height: 1)
+        rockets.emitterSize = CGSize(width: bounds.width * 0.8, height: 1)
     }
 
     private static func paper(_ size: CGSize, _ colour: UIColor) -> CAEmitterCell {
@@ -75,7 +75,8 @@ final class CelebrationView: UIView {
         up.velocity = 640
         up.velocityRange = 150
         up.yAcceleration = 120
-        up.emissionLongitude = -.pi / 2
+        // With a line as the emitter zero is straight up, and not to the right.
+        up.emissionLongitude = 0
         up.emissionRange = .pi / 9
         // The sparks take their colour from the rocket, so each one gets its own.
         up.color = UIColor(red: 0.75, green: 0.65, blue: 0.55, alpha: 1).cgColor

@@ -2,6 +2,7 @@ import CryptoKit
 import Foundation
 import Network
 import Security
+import os
 
 /// How the phone and the TV talk: directly, over the home network. There is no
 /// server, and nothing leaves the house.
@@ -10,6 +11,8 @@ enum Link {
     static let version = 1
     /// A show is about a kilobyte. Anything much larger is not from our app.
     static let limit = 64 * 1024
+    /// Says how a connection goes, never what is sent. Visible in Console.
+    static let log = Logger(subsystem: "se.agiletransition.brasa", category: "link")
 
     /// Both sides prove that they know the four digits on the TV, and the same
     /// digits encrypt the traffic. A phone with the wrong code never gets as
@@ -58,6 +61,7 @@ final class LinkChannel {
     func start() {
         connection.stateUpdateHandler = { [weak self] state in
             guard let self else { return }
+            Link.log.notice("connection: \(String(describing: state), privacy: .public)")
             switch state {
             case .ready:
                 self.wasReady = true

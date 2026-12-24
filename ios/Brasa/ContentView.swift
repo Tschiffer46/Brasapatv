@@ -15,9 +15,15 @@ struct ContentView: View {
                     .font(.custom("Pacifico-Regular", size: 430))
                     .foregroundColor(Color(red: 0.99, green: 0.86, blue: 0.55))
                     .shadow(color: .black.opacity(0.7), radius: 24)
+                    .lineLimit(1)
+                    .fixedSize()
                     .id(figure)
                     .transition(.asymmetric(insertion: .scale(scale: 1.35).combined(with: .opacity), removal: .opacity))
-                    .padding(.bottom, 60)
+                    // In the dark beside the fireplace. In front of the flames
+                    // the figure is as bright as what is behind it.
+                    .frame(width: 560)
+                    .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .trailing)
+                    .padding(.bottom, 120)
             }
             if theater.showsCode {
                 VStack {
