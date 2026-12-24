@@ -1,7 +1,8 @@
 # Att arbeta i det här repot
 
-En brasa för Apple TV: en film i 4K som går runt hela kvällen, och två ljud. Läs
-[STATUS.md](STATUS.md) för läget, [docs/ny-version.md](docs/ny-version.md) för hur en
+En brasa för Apple TV: en film i 4K som går runt hela kvällen, och två ljud. En
+iPhone-app väljer tema och skriver namnen. Läs [STATUS.md](STATUS.md) för läget,
+[docs/appen.md](docs/appen.md) för hur apparna är byggda, [docs/ny-version.md](docs/ny-version.md) för hur en
 ny version görs och [docs/plan.md](docs/plan.md) för vart det är på väg.
 
 Thomas äger appen. Han har ingen lokal klon och arbetar från telefonen, så allt som
@@ -13,7 +14,8 @@ på engelska.
 - **Repot är publikt.** Inga namn på personer, ingen banderolltext och ingen film med
   namn, varken i filer, commits eller PR-texter. `nissar.txt`, `banderoll.txt`,
   `tomtar.txt` och `names.txt` ligger i `.gitignore`.
-- **Appen pratar inte med nätet.** Inga konton, ingen reklam, ingen statistik.
+- **Apparna pratar bara med varandra, på det egna nätet.** Ingen server, inga konton,
+  ingen reklam, ingen statistik.
 - **Inga hemligheter här.** Certifikat och Apple-nyckel ligger hos Expo.
 - **Titta på bilden.** En film kan klara alla mätningar och ändå se fel ut. Granska
   rutor ur varje scen innan hela filmen körs, och skarven efteråt.
@@ -34,3 +36,11 @@ på engelska.
   avståndet 214. Ett steg inåt vid en handskakning räckte för att täcka ett namn.
 - **Händer försvinner bakom brättet** om de inte är minst 1,4 enheter ut från kroppen.
 - **TestFlight slutar fungera efter 90 dagar.** Då behövs ett nytt bygge.
+- **Fel kod som nyckel i TLS ger tystnad på telefonen.** Nätverkslagret försöker om i
+  det oändliga utan att säga varför. Därför frågar tv:n efter koden med ett eget
+  meddelande (`Link.swift`), och `scripts/test-link.sh` provar det.
+- **Ett grönt simulatorprov kan ha tittat på hemskärmen.** Provet måste kontrollera att
+  appen lever, och någon måste titta på bilderna.
+- **`defaults` ser inte appens inställningar på tvOS.** Läs plistfilen i stället.
+- **En skriptfil med samma namn som en modul skymmer den.** `tool/look.py` stoppade
+  hela filmen.
