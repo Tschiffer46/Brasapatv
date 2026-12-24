@@ -20,7 +20,7 @@ till tolvslaget. Ingen reklam, inget konto och ingen server.
 | Xcode-projektet, genereras utan Mac | `scripts/make-project.rb` |
 | Prov på Linux och i simulatorer | `scripts/test.sh`, `.github/workflows/simulator.yml` |
 | Bygget för TestFlight | `eas.json`, `.eas/build/` |
-| Hur filmerna gjordes | `scripts/video/`, `scripts/nissar/` |
+| Hur filmerna gjordes | `scripts/tv/`, `scripts/video/`, `scripts/nissar/` |
 | Tidigare pynt: strumpor, tomtar | `scripts/strumpor/`, `scripts/tomtar/` |
 | Filmen i bygge 5, i delar | `media/`, `scripts/join-media.sh` |
 
@@ -36,15 +36,16 @@ Kräver inloggning hos Expo (kontot `tschiffer46`, projektet `brasa`). Certifika
 profil och Apple-nyckel ligger där, inget av det finns i repot.
 
 ```bash
-npx eas-cli build -p ios --profile production --auto-submit   # tv
+npx eas-cli build -p ios --profile production --no-wait   # tv
 ```
 
 ```bash
-npx eas-cli build -p ios --profile telefon --auto-submit      # telefon
+npx eas-cli build -p ios --profile telefon --no-wait      # telefon
 ```
 
 Båda har samma identitet hos Apple men var sin profil, och Expo minns bara en profil i
-taget. Den måste bytas mellan byggena.
+taget. Den måste bytas mellan byggena. `scripts/testflight/ship.sh` kontrollerar det färdiga
+bygget och skickar det till Apple.
 
 Steg för steg, även med ny film: [docs/ny-version.md](docs/ny-version.md).
 

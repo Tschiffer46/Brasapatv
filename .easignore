@@ -6,6 +6,8 @@ node_modules/
 ios/build/
 DerivedData/
 media/
+# The film of the first version, which no app uses any more.
+ios/Brasa/brasa-*.mp4
 tests/
 shots/
 docs/

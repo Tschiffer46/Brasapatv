@@ -1,42 +1,51 @@
 # Göra en ny version
 
-## Byta namn eller text
+Namn och texter skrivs i telefonen, så ett ändrat namn kräver ingen ny film och inget nytt
+bygge. En ny version behövs när koden, nissarnas hyss eller filmerna ändras.
 
-Allt på bilden är inbakat i filmen. Ett ändrat namn kräver alltså en ny film.
+## Nya filmer
 
-1. Skriv namnen i `nissar.txt` och texten i `banderoll.txt`.
-2. Kör `nissetex.py` och `banntex.py`. **Titta på texturerna** och läs varje namn bokstav för bokstav.
-3. `banner.py 100 24 bnf` för banderollen.
-4. `need.py a` och `rend.sh a` för nissarna. Ändra i `choreo.py` först om hyssen ska bli andra.
-5. `nissar.py full 14.4` ger en hel ruta, `nissar.py strip 7 14.4 29` en remsa att granska. Titta innan hela filmen körs.
-6. `queue4.sh a`, `finish4.sh a`, `check4.py r4/a 1`.
+Se [scripts/tv/README.md](../scripts/tv/README.md). Titta på rutor ur varje fjärdedel med
+`filmtitt.py` innan filmen klipps ihop, och på skarvarna efteråt.
 
-Tider på en dator med fyra kärnor och 16 GB minne: ungefär 1,8 sekunder per ställning
-och en knapp halvtimme för filmens fyra delar.
+De färdiga filmerna ska ligga i `ios/Film/`: `jul`, `nyar` och `jubel`, var och en som
+`-4k.mp4`, `-1080.mp4` och `.spar`. De är för stora för git och finns inte i repot.
 
 ## Skicka till TestFlight
 
-1. Lägg filmerna i `ios/Brasa/` som `brasa-4k.mp4` och `brasa-1080.mp4`.
-2. Dela 4K-filmen, eftersom GitHub säger nej till filer över 100 MB, och skriv ny kontrollsumma:
-
-   ```bash
-   rm media/brasa-4k.mp4.part*
-   split -b 48000000 -d -a1 ios/Brasa/brasa-4k.mp4 media/brasa-4k.mp4.part
-   sha256sum ios/Brasa/brasa-4k.mp4 > media/brasa-4k.sha256
-   ```
-
-3. Bygg. Byggnumret räknas upp av sig självt.
+1. Prova logiken och filmernas spår: `scripts/test.sh`.
+2. Vänta tills *Simulator* är grön på GitHub, och titta på bilderna därifrån.
+3. Bygg tv-appen och iPhone-appen var för sig. Byggnumret räknas upp av sig självt.
 
    ```bash
    EAS_NO_VCS=1 npx eas-cli build -p ios --profile production --non-interactive --no-wait
    ```
 
-4. Skicka. Skriptet väntar på bygget, kontrollerar att rätt film ligger i appen och lämnar den till Apple.
-
    ```bash
-   scripts/testflight/ship.sh <byggets id> <mappen med filmerna>
+   EAS_NO_VCS=1 npx eas-cli build -p ios --profile telefon --non-interactive --no-wait
    ```
 
-5. Apple brukar vara klart inom en kvart. Sedan syns *Uppdatera* i TestFlight på tv:n.
+   Apparna har samma id hos Apple, och Expo använder en signeringsprofil åt gången. Rätt
+   profil (tvOS eller iOS) måste därför väljas i Expo före varje bygge.
 
-En film med riktiga namn görs i en kopia av repot som inte pushas.
+4. Kontrollera och skicka. Skriptet väntar på bygget, ser att det är rätt app med rätt filmer
+   och lämnar det till Apple. Med `--check` sist skickas inget.
+
+   ```bash
+   scripts/testflight/ship.sh production <byggets id>
+   ```
+
+   ```bash
+   scripts/testflight/ship.sh telefon <byggets id>
+   ```
+
+5. Apple brukar vara klart inom en kvart. Ägarens egna apparater uppdateras då av sig själva,
+   så skicka inte något mitt under en kväll när brasan används.
+6. Vännernas grupp kräver Apples granskning. Texterna finns i [testflight.md](testflight.md).
+
+Bygget slutar fungera efter 90 dagar.
+
+## Den första versionen
+
+Bygge 5 till 9 hade namnen inbakade i filmen. De skripten ligger kvar i `scripts/nissar`,
+`scripts/tomtar`, `scripts/strumpor` och `scripts/video`.
