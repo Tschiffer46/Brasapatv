@@ -174,6 +174,10 @@ final class StageRenderer {
         turn += 1
         fill(set, from: frame, header: header)
         e.setRenderPipelineState(labelPipeline)
+        // When a gnome looks far to the side, a part of the name is on the back of
+        // the hat. Those pieces lie over the front ones and must not be drawn.
+        e.setFrontFacing(.counterClockwise)
+        e.setCullMode(.back)
         let now = CACurrentMediaTime()
         for (i, l) in header.labels.enumerated() where i < words.count {
             guard let (index, count) = indexBuffer(l) else { continue }

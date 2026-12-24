@@ -23,7 +23,12 @@ final class CelebrationView: UIView {
         confetti.emitterCells = Self.colours.flatMap { colour in [CGSize(width: 16, height: 10), CGSize(width: 11, height: 11)].map { Self.paper($0, colour) } }
         rockets.emitterShape = .line
         rockets.renderMode = .additive
-        rockets.emitterCells = Self.fire.map { Self.rocket($0) }
+        rockets.emitterCells = Self.fire.enumerated().map { n, colour in
+            // Not the same pace for all, or they burst in step.
+            let rocket = Self.rocket(colour)
+            rocket.birthRate = [0.47, 0.41, 0.53, 0.35, 0.44][n]
+            return rocket
+        }
         // A salvo on the stroke of twelve, and then one now and then.
         rockets.birthRate = 2.5
         DispatchQueue.main.asyncAfter(deadline: .now() + 4) { [weak self] in self?.rockets.birthRate = 1 }
@@ -74,7 +79,6 @@ final class CelebrationView: UIView {
             k.cgContext.drawRadialGradient(g, startCenter: m, startRadius: 0, endCenter: m, endRadius: 12, options: [])
         }.cgImage
         let up = CAEmitterCell()
-        up.birthRate = 0.45
         up.lifetime = 1.35
         up.velocity = 640
         up.velocityRange = 150

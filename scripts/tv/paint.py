@@ -22,7 +22,7 @@ def put(o,mesh,light,vis,a,ink):     # o: BGR 0..1 frame, changed in place
                 P=np.float64([q[i],q[j],q[k]]); a0=np.floor(P.min(0)).astype(int); a1=np.ceil(P.max(0)).astype(int)+1; X,Y=np.meshgrid(np.arange(max(a0[0],x0),min(a1[0],x1)),np.arange(max(a0[1],y0),min(a1[1],y1)))
                 if X.size==0: continue
                 D=np.array([P[1]-P[0],P[2]-P[0]]).T
-                if abs(np.linalg.det(D))<1e-6: continue
+                if np.linalg.det(D)>-1e-6: continue       # the far side of the hat, seen through it
                 s=np.linalg.solve(D,np.stack([X.ravel()+.5-P[0][0],Y.ravel()+.5-P[0][1]])); ok=(s[0]>=-1e-6)&(s[1]>=-1e-6)&(s.sum(0)<=1+1e-6); T=np.float64([t[i],t[j],t[k]]); uv=T[0]+s[0][:,None]*(T[1]-T[0])+s[1][:,None]*(T[2]-T[0]); yy,xx=Y.ravel()[ok]-y0,X.ravel()[ok]-x0; U[yy,xx]=uv[ok,0]/(C-1); V[yy,xx]=uv[ok,1]/(R-1)
     on=U>=0; f=lambda t,b=cv2.BORDER_REPLICATE:cv2.remap(t,(U*t.shape[1]-.5).astype(np.float32),(V*t.shape[0]-.5).astype(np.float32),cv2.INTER_LINEAR,borderMode=b)
     k=max(1,int(a.shape[1]/max(np.hypot(*(mesh[R//2,-1]-mesh[R//2,0])),1))); A=f(cv2.blur(a,(k,k))); L=f(light.astype(np.float32)/255); S=(f(vis.astype(np.float32)/255) if vis is not None else 1)*on
