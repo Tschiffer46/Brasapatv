@@ -55,16 +55,21 @@ final class FilmPlayer {
     private static func item(_ url: URL, frames: Int, fps: Double) async -> AVPlayerItem? {
         let asset = AVURLAsset(url: url, options: [AVURLAssetPreferPreciseDurationAndTimingKey: true])
         guard let source = try? await asset.loadTracks(withMediaType: .video).first else { return nil }
+        return repeated(source, length: CMTime(value: CMTimeValue(frames), timescale: CMTimeScale(fps))).map { AVPlayerItem(asset: $0) }
+    }
+
+    /// Not async, so that the inserts are the plain ones and not one task switch
+    /// each.
+    private static func repeated(_ source: AVAssetTrack, length: CMTime) -> AVAsset? {
         let all = AVMutableComposition()
         guard let track = all.addMutableTrack(withMediaType: .video, preferredTrackID: kCMPersistentTrackID_Invalid) else { return nil }
-        let length = CMTime(value: CMTimeValue(frames), timescale: CMTimeScale(fps))
-        let range = CMTimeRange(start: .zero, duration: length)
-        let times = Int((12 * 3600 / length.seconds).rounded(.up))
+        // Twelve hours, or fewer for the two-second films in the tests: they
+        // would need twenty thousand pieces.
+        let times = min(Int((12 * 3600 / length.seconds).rounded(.up)), 600)
         for n in 0..<times {
-            let at = CMTimeMultiply(length, multiplier: Int32(n))
-            do { try track.insertTimeRange(range, of: source, at: at) } catch { return nil }
+            do { try track.insertTimeRange(CMTimeRange(start: .zero, duration: length), of: source, at: CMTimeMultiply(length, multiplier: Int32(n))) } catch { return nil }
         }
-        return AVPlayerItem(asset: all)
+        return all
     }
 
     private func install(_ item: AVPlayerItem) {

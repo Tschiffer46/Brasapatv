@@ -1,0 +1,44 @@
+# The same test on the oldest systems that can be had: an Apple TV HD (2015) and an
+# iPhone 8 with version 16. The simulators are several gigabytes to download, so
+# this runs by hand, or when this file changes.
+name: Äldre modeller
+
+on:
+  push:
+    paths: ['.github/workflows/older.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  run:
+    runs-on: macos-15
+    concurrency:
+      group: older-${{ github.ref }}
+      cancel-in-progress: true
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch the old systems
+        run: |
+          sudo rm -rf /Library/Developer/CoreSimulator/Volumes/visionOS* /Applications/Xcode_26* || true
+          df -h / | tail -1
+          xcodebuild -downloadPlatform tvOS -buildVersion 16.4 | tail -3
+          xcodebuild -downloadPlatform iOS -buildVersion 16.4 | tail -3
+          xcrun simctl list runtimes
+      - run: scripts/test-films.sh
+      - name: Build
+        run: scripts/build-simulators.sh
+      - name: Run
+        run: |
+          runtime() { xcrun simctl list runtimes -j | python3 -c "import json,sys; print([r['identifier'] for r in json.load(sys.stdin)['runtimes'] if r['identifier'].split('.')[-1].startswith('$1-16')][0])"; }
+          TV=$(xcrun simctl create 'Apple TV HD' com.apple.CoreSimulator.SimDeviceType.Apple-TV-1080p "$(runtime tvOS)")
+          PHONE=$(xcrun simctl create 'iPhone 8' com.apple.CoreSimulator.SimDeviceType.iPhone-8 "$(runtime iOS)")
+          export TV PHONE
+          scripts/test-simulators.sh
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: shots
+          path: shots
