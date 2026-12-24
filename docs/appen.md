@@ -32,8 +32,9 @@ fyra steg av 255.
 ## Förbindelsen
 
 Tv:n syns på det egna nätet under sitt eget namn. Telefonen hittar den själv, och
-användaren skriver koden på fyra siffror som tv:n visar. Koden är nyckeln i
-krypteringen: med fel kod kommer telefonen inte fram alls. Efter tio fel på en minut
+användaren skriver koden på fyra siffror som tv:n visar. Tv:n ställer
+en fråga som bara den som kan koden kan svara rätt på; själva koden skickas aldrig. Vid
+fel svar säger tv:n det och inget mer. Efter tio fel på en minut
 släpper tv:n inte in någon förrän minuten har gått.
 
 Ingen server är inblandad och inget lämnar hemmet. Fyra siffror räcker mot en granne på

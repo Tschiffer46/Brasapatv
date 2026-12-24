@@ -14,13 +14,15 @@ enum Link {
     /// Says how a connection goes, never what is sent. Visible in Console.
     static let log = Logger(subsystem: "se.agiletransition.brasa", category: "link")
 
-    /// Both sides prove that they know the four digits on the TV, and the same
-    /// digits encrypt the traffic. A phone with the wrong code never gets as
-    /// far as sending a message.
-    static func parameters(code: String) -> NWParameters {
+    /// The key is the same in every copy of the app. It keeps the traffic out of
+    /// plain sight, but it is the four digits that let a phone in: see `proof`.
+    ///
+    /// The digits were the key at first. With the wrong ones the phone's network
+    /// stack then said nothing at all and just kept trying, so the owner never
+    /// learned that the code was wrong.
+    static func parameters() -> NWParameters {
         let tls = NWProtocolTLS.Options()
-        let key = HMAC<SHA256>.authenticationCode(for: Data("brasa tv".utf8), using: SymmetricKey(data: Data(code.utf8)))
-        let secret = key.withUnsafeBytes { DispatchData(bytes: $0) }
+        let secret = Data(SHA256.hash(data: Data("brasa tv".utf8))).withUnsafeBytes { DispatchData(bytes: $0) }
         let identity = Data("brasa".utf8).withUnsafeBytes { DispatchData(bytes: $0) }
         sec_protocol_options_add_pre_shared_key(tls.securityProtocolOptions, secret as __DispatchData, identity as __DispatchData)
         sec_protocol_options_append_tls_ciphersuite(tls.securityProtocolOptions,
@@ -32,16 +34,28 @@ enum Link {
         tcp.keepaliveIdle = 10
         tcp.keepaliveInterval = 5
         tcp.keepaliveCount = 3
-        let p = NWParameters(tls: tls, tcp: tcp)
-        return p
+        return NWParameters(tls: tls, tcp: tcp)
+    }
+
+    /// The phone's answer to the TV's question. The digits themselves are never
+    /// sent, and an answer is of no use for the next question.
+    static func proof(code: String, question: Data) -> Data {
+        Data(HMAC<SHA256>.authenticationCode(for: question, using: SymmetricKey(data: Data(code.utf8))))
+    }
+
+    static func isProof(_ answer: Data, code: String, question: Data) -> Bool {
+        HMAC<SHA256>.isValidAuthenticationCode(answer, authenticating: question, using: SymmetricKey(data: Data(code.utf8)))
     }
 }
 
 struct LinkMessage: Codable {
-    enum Kind: String, Codable { case hello, show, rehearse }
+    /// The TV asks a question, the phone answers with its proof, and the TV
+    /// says hello or wrongCode. After that both may send shows.
+    enum Kind: String, Codable { case question, answer, wrongCode, hello, show, rehearse }
     var kind: Kind
     var version = Link.version
     var show: Show?
+    var data: Data?
 }
 
 /// One connection, with messages as a four-byte length followed by JSON.
@@ -68,15 +82,13 @@ final class LinkChannel {
                 self.onState?(.ready)
                 self.receive()
             case .failed(let e): self.close(e)
-            // A wrong code can end up here too. The caller decides whether to wait.
-            case .waiting(let e): self.wasReady ? self.close(e) : self.onWaiting?(e)
+            case .waiting(let e): if self.wasReady { self.close(e) }
             case .cancelled: self.close(nil)
             default: break
             }
         }
         connection.start(queue: .main)
     }
-    var onWaiting: ((NWError) -> Void)?
 
     func close(_ error: NWError? = nil) {
         guard !isClosed else { return }
@@ -85,7 +97,6 @@ final class LinkChannel {
         onState?(.closed(error))
         onState = nil
         onMessage = nil
-        onWaiting = nil
     }
 
     func send(_ message: LinkMessage) {

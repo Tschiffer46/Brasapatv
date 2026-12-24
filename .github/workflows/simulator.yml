@@ -11,19 +11,21 @@ on:
 permissions:
   contents: read
 
-concurrency:
-  group: simulator-${{ github.ref }}
-  cancel-in-progress: true
-
 jobs:
   link:
     runs-on: macos-15
+    concurrency:
+      group: link-${{ github.ref }}
+      cancel-in-progress: true
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
       - run: scripts/test-link.sh
   run:
     runs-on: macos-15
+    concurrency:
+      group: simulators-${{ github.ref }}
+      cancel-in-progress: true
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4

@@ -35,7 +35,7 @@ import Network
     var start = Date()
     client.enter(code: wrong(1))
     let told = await wait(12) { client.status == .needsCode(wrong: true) }
-    check(told, "fel kod: telefonen säger att den är fel (\(client.status), \(String(format: "%.1f", Date().timeIntervalSince(start))) s)")
+    check(told && Date().timeIntervalSince(start) < 3, "fel kod: telefonen säger att den är fel (\(client.status), \(String(format: "%.1f", Date().timeIntervalSince(start))) s)")
     check(phones == 0 && onPhone.isEmpty, "fel kod: ingen är ansluten och inget är avslöjat")
 
     client.enter(code: server.code)
@@ -56,10 +56,13 @@ import Network
     start = Date()
     check(await wait(30) { client.status == .connected }, "tv:n är tillbaka: telefonen ansluter själv (\(String(format: "%.1f", Date().timeIntervalSince(start))) s)")
 
-    for n in 2...11 {
+    start = Date()
+    var refusals = 1
+    for n in 2...10 {
         client.enter(code: wrong(n))
-        _ = await wait(12) { client.status == .needsCode(wrong: true) }
+        if await wait(5, for: { client.status == .needsCode(wrong: true) }) { refusals += 1 }
     }
+    check(refusals == 10, "varje fel kod får besked (\(refusals) av 10, \(String(format: "%.1f", Date().timeIntervalSince(start))) s)")
     client.enter(code: server.code)
     check(await !wait(4) { client.status == .connected }, "efter tio fel släpps inte ens rätt kod in på en minut")
     print(failures == 0 ? "Förbindelsen håller." : "\(failures) prov föll.")

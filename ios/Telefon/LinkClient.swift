@@ -106,62 +106,56 @@ final class LinkClient: ObservableObject {
         guard let code = code(for: chosen) else { return status = .needsCode(wrong: false) }
         attempt += 1
         let mine = attempt
+        // A new code can be typed while the last one is still being tried.
+        channel?.close()
         status = .connecting
-        let made = LinkChannel(NWConnection(to: endpoint, using: Link.parameters(code: code)))
+        let made = LinkChannel(NWConnection(to: endpoint, using: Link.parameters()))
         channel = made
         made.onState = { [weak self] state in
             Task { @MainActor in
                 guard let self, mine == self.attempt else { return }
-                switch state {
-                case .connecting: break
-                case .ready: self.status = .connected
-                case .closed(let error): self.lost(error, wasReady: made.wasReady)
-                }
-            }
-        }
-        made.onWaiting = { [weak self] error in
-            Task { @MainActor in
-                guard let self, mine == self.attempt else { return }
-                if Self.meansWrongCode(error) { self.lost(error, wasReady: false) }
+                if case .closed = state { self.lost() }
             }
         }
         made.onMessage = { [weak self] message in
             Task { @MainActor in
-                guard let self, mine == self.attempt, let show = message.show else { return }
-                self.onShow(show, message.kind == .hello)
+                guard let self, mine == self.attempt else { return }
+                switch message.kind {
+                case .question:
+                    if let question = message.data { made.send(LinkMessage(kind: .answer, data: Link.proof(code: code, question: question))) }
+                case .wrongCode: self.refused()
+                case .hello, .show:
+                    guard let show = message.show else { return }
+                    if message.kind == .hello { self.status = .connected }
+                    self.onShow(show, message.kind == .hello)
+                case .answer, .rehearse: break
+                }
             }
         }
         made.start()
         Task { @MainActor in
             try? await Task.sleep(nanoseconds: 10_000_000_000)
-            if mine == attempt, status == .connecting { lost(nil, wasReady: false) }
+            if mine == attempt, status == .connecting { lost() }
         }
     }
 
-    private func lost(_ error: NWError?, wasReady: Bool) {
+    private func refused() {
         attempt += 1
         channel?.close()
         channel = nil
-        // The TV hangs up during the handshake when the digits are wrong. The
-        // error then comes from TLS, or is a plain reset.
-        if !wasReady, let error, Self.meansWrongCode(error) {
-            if let chosen { setCode(nil, for: chosen) }
-            status = .needsCode(wrong: true)
-            return
-        }
+        if let chosen { setCode(nil, for: chosen) }
+        status = .needsCode(wrong: true)
+    }
+
+    private func lost() {
+        attempt += 1
+        channel?.close()
+        channel = nil
         status = .searching
         let mine = attempt
         Task { @MainActor in
             try? await Task.sleep(nanoseconds: 2_000_000_000)
             if mine == attempt, channel == nil { connect() }
-        }
-    }
-
-    private static func meansWrongCode(_ error: NWError) -> Bool {
-        switch error {
-        case .tls: return true
-        case .posix(let code): return code == .ECONNRESET
-        default: return false
         }
     }
 
