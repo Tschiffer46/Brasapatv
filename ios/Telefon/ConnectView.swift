@@ -48,7 +48,7 @@ struct ConnectView: View {
                     ForEach(link.tvs, id: \.self) { tv in
                         Button { link.choose(tv) } label: {
                             HStack {
-                                Text(tv).foregroundColor(Look.text)
+                                Text(tv).foregroundColor(Look.text).lineLimit(1).truncationMode(.middle)
                                 Spacer()
                                 if tv == link.chosen { Image(systemName: "checkmark").foregroundColor(Look.ember) }
                             }
