@@ -9,15 +9,15 @@ Appen är ute för intern test i TestFlight. Den är inte släppt i App Store.
 | 5 | Brasan i 4K med ljud | Ersatt |
 | 6 | Julstrumpor med namn | Ersatt |
 | 7 | Fem tomtar framför strumporna | Ersatt, går ut 23 mars 2027 |
-| 8 | Banderoll och tio nissar i stället för strumporna | **Ute för intern test**, går ut 24 mars 2027 |
-| 9 | Ett andra varv med nya hyss, 163 sekunder i stället för 82 | Filmen räknas ut |
+| 8 | Banderoll och tio nissar i stället för strumporna | Ersatt, går ut 24 mars 2027 |
+| 9 | Ett andra varv med nya hyss, 163 sekunder i stället för 82 | **Ute för intern test**, går ut 24 mars 2027 |
 
 Filmerna i bygge 6 till 9 har namn på privatpersoner och finns därför inte här. Filmen
 i repot är brasan utan pynt, samma som i bygge 5.
 
-## Kontrollerat i bygge 8
+## Kontrollerat i bygge 9
 
-- 1961 rutor av 1961. Hoppet där loopen börjar om är 2,78, att jämföra med 2,73 mellan två vanliga rutor.
+- 3922 rutor av 3922. Hoppet där loopen börjar om är 2,78, att jämföra med 2,72 mellan två vanliga rutor. Skarven mellan varven är också 2,78.
 - Båda filmerna i det färdiga bygget är desamma som de som räknades ut.
 - Bilder ur varje scen är granskade för hand. Hela filmen är inte sedd i realtid på en tv.
 
