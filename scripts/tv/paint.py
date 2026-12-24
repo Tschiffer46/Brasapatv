@@ -8,7 +8,7 @@ SH=float(os.environ.get('SH','.023'))
 def art(txt,w,h,bw,bh,mx,sc):
     size=mx
     while True:
-        f=ImageFont.truetype(FT,int(size)); im=Image.new('L',(w,h)); d=ImageDraw.Draw(im); x0,y0,x1,y1=d.textbbox((0,0),txt,font=f)
+        f=ImageFont.truetype(FT,int(size)); im=Image.new('L',(w,h)); d=ImageDraw.Draw(im); x0,y0,x1,y1=d.textbbox((0,0),txt,font=f); y1=max(y1,f.getmetrics()[0]+.2*int(size)) if sc!=1 else y1      # room for a g or a y on the banner
         if x1-x0<=bw and y1-y0<=bh: break
         size*=.97
     d.text((w/2-(x0+x1)/2,h/2-(y0+y1)/2),txt,font=f,fill=255,stroke_width=max(1,round(4.5*sc)),stroke_fill=255); m=np.asarray(im).astype(np.float32)/255

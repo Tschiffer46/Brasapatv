@@ -16,9 +16,12 @@ enum LabelPainter {
         /// Texture pixels per pixel of the knitted pattern the text sits on, so
         /// that the threads are as thick on the banner as on the hats.
         let scale: CGFloat
+        /// Room kept below the line, in font sizes, for a text without a g or a
+        /// y. Otherwise it grows and sits on the border of the banner.
+        let below: CGFloat
 
-        static let hat = Style(width: 800, height: 308, boxWidth: 583, boxHeight: 286, maxSize: 240, scale: 1)
-        static let banner = Style(width: 4096, height: 422, boxWidth: 3990, boxHeight: 384, maxSize: 430, scale: 0.826)
+        static let hat = Style(width: 800, height: 308, boxWidth: 583, boxHeight: 286, maxSize: 240, scale: 1, below: 0)
+        static let banner = Style(width: 4096, height: 422, boxWidth: 3990, boxHeight: 384, maxSize: 430, scale: 0.826, below: 0.2)
     }
 
     /// Nil for an empty text. Takes some tens of milliseconds for the banner:
@@ -65,11 +68,17 @@ enum LabelPainter {
                 NSAttributedString.Key(kCTStrokeWidthAttributeName as String): stroke
             ]))
         }
-        let probe = CTLineGetBoundsWithOptions(line(100), .useGlyphPathBounds)
+        func bounds(_ line: CTLine, _ size: CGFloat) -> CGRect {
+            let ink = CTLineGetBoundsWithOptions(line, .useGlyphPathBounds)
+            guard style.below > 0, ink.height > 0 else { return ink }
+            let low = min(ink.minY, -style.below * size)
+            return CGRect(x: ink.minX, y: low, width: ink.width, height: ink.maxY - low)
+        }
+        let probe = bounds(line(100), 100)
         guard probe.width > 0, probe.height > 0, probe.width.isFinite, probe.height.isFinite else { return nil }
         let size = min(style.maxSize, 100 * min(style.boxWidth / probe.width, style.boxHeight / probe.height))
         let made = line(size)
-        let box = CTLineGetBoundsWithOptions(made, .useGlyphPathBounds)
+        let box = bounds(made, size)
         let (w, h) = (style.width, style.height)
         var mask = [UInt8](repeating: 0, count: w * h)
         let drawn = mask.withUnsafeMutableBytes { raw -> Bool in
