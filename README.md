@@ -18,8 +18,13 @@ ligger i appen. Öppna appen, så brinner det tills du stänger den.
 | Så gjordes filmen | `scripts/video/` |
 | Julstrumporna med namn (ingår inte i filmen här) | `scripts/strumpor/` |
 | Tomtarna med namn på luvorna (ingår inte i filmen här) | `scripts/tomtar/` |
+| Banderollen och de tio nissarna (ingår inte i filmen här) | `scripts/nissar/` |
+| Vänta på bygget, kontrollera filmen, skicka till Apple | `scripts/testflight/ship.sh` |
 | Bygget för TestFlight | `eas.json`, `.eas/build/brasa-tvos.yml` |
 | Provkörning i simulator med skärmbilder | `.github/workflows/simulator.yml` |
+
+Läget just nu: [STATUS.md](STATUS.md). Vart det är på väg: [docs/plan.md](docs/plan.md).
+Regler och lärdomar: [CLAUDE.md](CLAUDE.md).
 
 Kör `scripts/join-media.sh` före `make-project.rb` eller Xcode, annars saknas 4K-filmen.
 
@@ -34,6 +39,8 @@ profil och Apple-nyckel ligger där, inget av det finns i repot.
 ```bash
 npx eas-cli build -p ios --profile production --auto-submit
 ```
+
+Steg för steg, även med ny film: [docs/ny-version.md](docs/ny-version.md).
 
 Ett TestFlight-bygge slutar fungera efter 90 dagar. Då behövs ett nytt.
 
