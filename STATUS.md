@@ -30,14 +30,13 @@ i repot är brasan utan pynt, samma som i bygge 5.
 - Båda apparna tillsammans i simulator: första start, ihopkoppling, byte till nyår, fel
   kod, nedräkning, tolvslag och tillbaka. På Apple TV 4K med iPhone 16 (system 18) och på
   Apple TV HD från 2015 med iPhone 8 (system 16).
+- De tre filmerna utan namn: rutor ur varje fjärdedel, skarven där de börjar om och
+  appens läsning av textspåret, ruta för ruta. Jul och nyår är 163 sekunder, jublet 82.
+  Tillsammans 1,1 GB. De ligger inte i git.
 
 Tv-appen låg på hemskärmen efter en omstart i två körningar av tre. Provfilmerna är två
 sekunder långa och blev tjugotusen bitar i spelaren. Med högst sexhundra bitar har det
 inte hänt igen, men någon annan bekräftelse på orsaken finns inte.
-
-- De tre filmerna utan namn: rutor ur varje fjärdedel, skarven där de börjar om och
-  appens läsning av textspåret, ruta för ruta. Jul och nyår är 163 sekunder, jublet 82.
-  Tillsammans 1,1 GB. De ligger inte i git.
 
 Inte kontrollerat än: en riktig Apple TV, en riktig iPhone, iOS 15 och hela filmerna
 inne i appen.
@@ -45,6 +44,7 @@ inne i appen.
 ## Närmast
 
 1. En enkel tv-app och iPhone-app till nyårsafton, se [docs/appen.md](docs/appen.md).
-   Koden finns här och är provad i simulator. Den är inte ute i TestFlight än.
+   Bygge 10 (iPhone) och 11 (Apple TV) är gjorda, signerade och kontrollerade med
+   `ship.sh --check`. De är inte skickade till Apple än.
 2. Namn på produkten och ett privat repo, 25 december.
 3. Kontrollera eldklippets licens innan något säljs.
