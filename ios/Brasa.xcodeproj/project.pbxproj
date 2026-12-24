@@ -7,106 +7,260 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		13FE18C66AA18F1B0356B519 /* FireSound.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00262E1BCC3968E1DB14F1A7 /* FireSound.swift */; };
-		22B3DBA0258936DF4192F191 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 35F5C1C5216AD611FAB8866C /* ContentView.swift */; };
-		25E3407FEE181350291EA308 /* knaster-1.caf in Resources */ = {isa = PBXBuildFile; fileRef = B0FA477B92D7C7121AF2ED07 /* knaster-1.caf */; };
-		2732A845EA4895F38D57EA45 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E885BFAC677637421C12EC9B /* Foundation.framework */; };
-		34447A5A252523FC624371FE /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 78AD86F096F416D24AC2E12D /* Assets.xcassets */; };
-		7F6C8C55D41B685F9BC11814 /* FireplaceView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89F9C4A1DE50AE427AEB5996 /* FireplaceView.swift */; };
-		953BF4A0911D56E4FB4CF3E8 /* knaster-2.caf in Resources */ = {isa = PBXBuildFile; fileRef = A796199724FF090BA71A8AA8 /* knaster-2.caf */; };
-		957151D7016A12389F0AA802 /* brasa-1080.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = B472AB63E2CAF777BAE4EAFE /* brasa-1080.mp4 */; };
-		C290DB0FE40E0E3B3AE974AA /* BrasaApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 81CF90A41F9F1B4B6447E3FE /* BrasaApp.swift */; };
-		DAE1D64FA0AE02EFE563E4B8 /* brasa-4k.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = 96F6A28EDBF5F0B0B8374064 /* brasa-4k.mp4 */; };
+		01A6CA4AAC010412BF5A59BC /* jubel-1080.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = AD0B4A3F447716D4966E1082 /* jubel-1080.mp4 */; };
+		04EAAB54792136FE1D4A4CCB /* PhoneModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E59DD4AEFAE861E21BF651F /* PhoneModel.swift */; };
+		0564C85B918796F702E0762E /* nyar-still.spar in Resources */ = {isa = PBXBuildFile; fileRef = 7D214DD7D568FFAD27956B60 /* nyar-still.spar */; };
+		0617AF6D6D555556917ECD3B /* knaster-1.caf in Resources */ = {isa = PBXBuildFile; fileRef = B595D6FC80C3914A38CBA6A1 /* knaster-1.caf */; };
+		11AD536B054C277692F04FFA /* Midnight.swift in Sources */ = {isa = PBXBuildFile; fileRef = 492F5CBD4939E11DEBD98C5C /* Midnight.swift */; };
+		1C3315DCD2130D3883B1D751 /* jubel.spar in Resources */ = {isa = PBXBuildFile; fileRef = 7F074B18B4FF07C9924A1226 /* jubel.spar */; };
+		1CCEA71028BEF122D08F67B9 /* Pacifico-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 2E7CE826CB2BAFAF6B7EA8CD /* Pacifico-Regular.ttf */; };
+		29C92CC8F586D3EF54EEF766 /* nyar.spar in Resources */ = {isa = PBXBuildFile; fileRef = 222031C3D7E128F2008D7A67 /* nyar.spar */; };
+		29E25C03AEF66FF9F546F3EF /* StageRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 68C25B5FF22281A138BBC923 /* StageRenderer.swift */; };
+		29F1BC87E664AD085F25701C /* Celebration.swift in Sources */ = {isa = PBXBuildFile; fileRef = 80C8629B0976AC9BD571404F /* Celebration.swift */; };
+		2D320E1393204AA963570B11 /* Midnight.swift in Sources */ = {isa = PBXBuildFile; fileRef = 492F5CBD4939E11DEBD98C5C /* Midnight.swift */; };
+		31D83534D12CDF0CE5CE2638 /* Stage.metal in Sources */ = {isa = PBXBuildFile; fileRef = 1C9D539B2E1592FC2F74089B /* Stage.metal */; };
+		34F50F73A8615520C9F33416 /* Show.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1A003146C767F086825CD2E /* Show.swift */; };
+		35DDFC04574040D3F203B9BD /* HatColours.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD58F06EC6202C0E9476A116 /* HatColours.swift */; };
+		3E9B9D525C09527A2C1DAB77 /* LabelTrack.swift in Sources */ = {isa = PBXBuildFile; fileRef = 694232CD2979ACF6A780D98A /* LabelTrack.swift */; };
+		440217282157627877E62763 /* jul-still.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 73B1D3CCB227EF6170F0AC02 /* jul-still.jpg */; };
+		4470E9AD487AF4CEE6A2587F /* LabelPainter.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9F413A12D87A6E24F3E010B /* LabelPainter.swift */; };
+		4998E8C8FA606D44E98A62EA /* FilmPlayer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00E915B690CCE7A1C66DBB18 /* FilmPlayer.swift */; };
+		5138124F1FAEEF6772FC3F12 /* Pacifico-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 2E7CE826CB2BAFAF6B7EA8CD /* Pacifico-Regular.ttf */; };
+		516F6ED7060D262EE53EDCF9 /* Look.swift in Sources */ = {isa = PBXBuildFile; fileRef = A62FB20FC7FEBA2A7DB5E39D /* Look.swift */; };
+		5D9F6B81FAFBE143464CBEDD /* FireSound.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8DD9022CFFDFF710AE6F2BE /* FireSound.swift */; };
+		67A2FBD96894CEE3298E8662 /* Link.swift in Sources */ = {isa = PBXBuildFile; fileRef = 907D0A53A2117AE21196E92D /* Link.swift */; };
+		69CDFA4E49928CE45FBC7A90 /* knaster-2.caf in Resources */ = {isa = PBXBuildFile; fileRef = DAE8A3426E855486DB683DC5 /* knaster-2.caf */; };
+		6FB0C9784287CBF15DCCD452 /* nyar-still.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 6B5C0618311F5382012F1134 /* nyar-still.jpg */; };
+		7443EF19DDD6843E58F26884 /* jul.spar in Resources */ = {isa = PBXBuildFile; fileRef = F5B09FF9FB769873DA441395 /* jul.spar */; };
+		79F7D5B163566EB88DD7D1A7 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 6D1F3CBB0536C78C899AE515 /* Assets.xcassets */; };
+		86B85EDFF41E8B24A1A2A850 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8406D2DF722404073F9FBAF9 /* ContentView.swift */; };
+		886E6692B6E76CEF49BF9D90 /* Show.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1A003146C767F086825CD2E /* Show.swift */; };
+		8B37B29DC971A91E3E44DFD8 /* LinkClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0D4979E337EEE0F82130DA88 /* LinkClient.swift */; };
+		8D1AD8791B183A770CD3788D /* jul-1080.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = 32FE62460432F9D127734BA4 /* jul-1080.mp4 */; };
+		8FF1DC4737E8B3AB37E0F1D4 /* LinkServer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 58282291380F376E192F5EC3 /* LinkServer.swift */; };
+		91D7A6C730C7E83D78220FD4 /* jubel-4k.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = BC12AE62004C0DF31591F664 /* jubel-4k.mp4 */; };
+		99025E6FFCC500BBFBED6306 /* nyar-4k.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = 30059ED42BF9CE38F5749CC7 /* nyar-4k.mp4 */; };
+		992B70C9C8DA1EECDC0BDF97 /* StageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D381A97013C7E3004DCCD96E /* StageView.swift */; };
+		A14BDD40B07C5C7443EC48D9 /* nyar-1080.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = 69CB2318E696AD8ED2B0D548 /* nyar-1080.mp4 */; };
+		A5E76C215770E00ABD5CF6B9 /* LabelTrack.swift in Sources */ = {isa = PBXBuildFile; fileRef = 694232CD2979ACF6A780D98A /* LabelTrack.swift */; };
+		BA7FA6BD1768FBA20EECAC1A /* LabelPainter.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9F413A12D87A6E24F3E010B /* LabelPainter.swift */; };
+		C4FEDFF6E7C6E5066CCC5671 /* Stage.metal in Sources */ = {isa = PBXBuildFile; fileRef = 1C9D539B2E1592FC2F74089B /* Stage.metal */; };
+		C5CE0ACD61BAA9C8A73316B0 /* ConnectView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2246702FE3B4E16B51B58942 /* ConnectView.swift */; };
+		C707C0BB35705F5BB2382D98 /* TelefonApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = D9826AEC8B41BCCC1661C944 /* TelefonApp.swift */; };
+		D9C758490318F1AC2BE0CD80 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 5895D1EAA9217CA14F333B4B /* Foundation.framework */; };
+		DCFD60E0B985D91AFA03CBB8 /* jul-4k.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = 9367A0C358070DDCD5689E3E /* jul-4k.mp4 */; };
+		DF0B6A250ED3E156D9D153CF /* BrasaApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A4A0465EE387E32B356D2E0 /* BrasaApp.swift */; };
+		E15E6466941EC2A21168B262 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AC48A0CB0D8466B43F8F5D9C /* Assets.xcassets */; };
+		E692846E107647C936E04013 /* Link.swift in Sources */ = {isa = PBXBuildFile; fileRef = 907D0A53A2117AE21196E92D /* Link.swift */; };
+		E77F196198225A33B9F707C6 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2412EF87B9053A31C95AB762 /* HomeView.swift */; };
+		EB8AFC294027F6F2577FC7F5 /* PreviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9D917C7445907C2EAB8A3FCE /* PreviewView.swift */; };
+		ED0BC9CBA3F37331395922CA /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A9CFE5826C211828B6C7B43A /* Foundation.framework */; };
+		EF85316FBB2B52111FF2E352 /* jul-still.spar in Resources */ = {isa = PBXBuildFile; fileRef = 9BBB7592F63F23D145F97CAF /* jul-still.spar */; };
+		EF9C6E28AEC619195EEA9C7D /* Theater.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B29F3B195218263E4A8BEAF /* Theater.swift */; };
+		FDDA2E0DD99433A6D46EB76C /* StageRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 68C25B5FF22281A138BBC923 /* StageRenderer.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
-		00262E1BCC3968E1DB14F1A7 /* FireSound.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = FireSound.swift; sourceTree = "<group>"; };
-		35F5C1C5216AD611FAB8866C /* ContentView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
-		747E73A342C73AF2126F530D /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
-		78AD86F096F416D24AC2E12D /* Assets.xcassets */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
-		81CF90A41F9F1B4B6447E3FE /* BrasaApp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BrasaApp.swift; sourceTree = "<group>"; };
-		89F9C4A1DE50AE427AEB5996 /* FireplaceView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = FireplaceView.swift; sourceTree = "<group>"; };
-		96F6A28EDBF5F0B0B8374064 /* brasa-4k.mp4 */ = {isa = PBXFileReference; includeInIndex = 1; path = "brasa-4k.mp4"; sourceTree = "<group>"; };
-		A796199724FF090BA71A8AA8 /* knaster-2.caf */ = {isa = PBXFileReference; includeInIndex = 1; path = "knaster-2.caf"; sourceTree = "<group>"; };
-		B0FA477B92D7C7121AF2ED07 /* knaster-1.caf */ = {isa = PBXFileReference; includeInIndex = 1; path = "knaster-1.caf"; sourceTree = "<group>"; };
-		B472AB63E2CAF777BAE4EAFE /* brasa-1080.mp4 */ = {isa = PBXFileReference; includeInIndex = 1; path = "brasa-1080.mp4"; sourceTree = "<group>"; };
-		C01FD0A2F1ABBD55CB55C767 /* Brasa.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Brasa.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		E885BFAC677637421C12EC9B /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS26.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		00E915B690CCE7A1C66DBB18 /* FilmPlayer.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = FilmPlayer.swift; sourceTree = "<group>"; };
+		0D4979E337EEE0F82130DA88 /* LinkClient.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = LinkClient.swift; sourceTree = "<group>"; };
+		1C00A963499DC1481303E193 /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		1C9D539B2E1592FC2F74089B /* Stage.metal */ = {isa = PBXFileReference; includeInIndex = 1; path = Stage.metal; sourceTree = "<group>"; };
+		222031C3D7E128F2008D7A67 /* nyar.spar */ = {isa = PBXFileReference; includeInIndex = 1; path = nyar.spar; sourceTree = "<group>"; };
+		2246702FE3B4E16B51B58942 /* ConnectView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ConnectView.swift; sourceTree = "<group>"; };
+		2412EF87B9053A31C95AB762 /* HomeView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		25BE48351E557AA5D89D3D02 /* BrasaTelefon.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BrasaTelefon.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		2E7CE826CB2BAFAF6B7EA8CD /* Pacifico-Regular.ttf */ = {isa = PBXFileReference; includeInIndex = 1; path = "Pacifico-Regular.ttf"; sourceTree = "<group>"; };
+		30059ED42BF9CE38F5749CC7 /* nyar-4k.mp4 */ = {isa = PBXFileReference; includeInIndex = 1; path = "nyar-4k.mp4"; sourceTree = "<group>"; };
+		32FE62460432F9D127734BA4 /* jul-1080.mp4 */ = {isa = PBXFileReference; includeInIndex = 1; path = "jul-1080.mp4"; sourceTree = "<group>"; };
+		3B29F3B195218263E4A8BEAF /* Theater.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Theater.swift; sourceTree = "<group>"; };
+		492F5CBD4939E11DEBD98C5C /* Midnight.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Midnight.swift; sourceTree = "<group>"; };
+		4A4A0465EE387E32B356D2E0 /* BrasaApp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BrasaApp.swift; sourceTree = "<group>"; };
+		58282291380F376E192F5EC3 /* LinkServer.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = LinkServer.swift; sourceTree = "<group>"; };
+		5895D1EAA9217CA14F333B4B /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		68C25B5FF22281A138BBC923 /* StageRenderer.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = StageRenderer.swift; sourceTree = "<group>"; };
+		694232CD2979ACF6A780D98A /* LabelTrack.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = LabelTrack.swift; sourceTree = "<group>"; };
+		69CB2318E696AD8ED2B0D548 /* nyar-1080.mp4 */ = {isa = PBXFileReference; includeInIndex = 1; path = "nyar-1080.mp4"; sourceTree = "<group>"; };
+		6B5C0618311F5382012F1134 /* nyar-still.jpg */ = {isa = PBXFileReference; includeInIndex = 1; path = "nyar-still.jpg"; sourceTree = "<group>"; };
+		6D1F3CBB0536C78C899AE515 /* Assets.xcassets */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		6E59DD4AEFAE861E21BF651F /* PhoneModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhoneModel.swift; sourceTree = "<group>"; };
+		73B1D3CCB227EF6170F0AC02 /* jul-still.jpg */ = {isa = PBXFileReference; includeInIndex = 1; path = "jul-still.jpg"; sourceTree = "<group>"; };
+		7D214DD7D568FFAD27956B60 /* nyar-still.spar */ = {isa = PBXFileReference; includeInIndex = 1; path = "nyar-still.spar"; sourceTree = "<group>"; };
+		7F074B18B4FF07C9924A1226 /* jubel.spar */ = {isa = PBXFileReference; includeInIndex = 1; path = jubel.spar; sourceTree = "<group>"; };
+		80C8629B0976AC9BD571404F /* Celebration.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Celebration.swift; sourceTree = "<group>"; };
+		8406D2DF722404073F9FBAF9 /* ContentView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		907D0A53A2117AE21196E92D /* Link.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Link.swift; sourceTree = "<group>"; };
+		9367A0C358070DDCD5689E3E /* jul-4k.mp4 */ = {isa = PBXFileReference; includeInIndex = 1; path = "jul-4k.mp4"; sourceTree = "<group>"; };
+		9BBB7592F63F23D145F97CAF /* jul-still.spar */ = {isa = PBXFileReference; includeInIndex = 1; path = "jul-still.spar"; sourceTree = "<group>"; };
+		9C3A67E1DABAF4103B82F023 /* Brasa.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Brasa.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		9D917C7445907C2EAB8A3FCE /* PreviewView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PreviewView.swift; sourceTree = "<group>"; };
+		A1A003146C767F086825CD2E /* Show.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Show.swift; sourceTree = "<group>"; };
+		A62FB20FC7FEBA2A7DB5E39D /* Look.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Look.swift; sourceTree = "<group>"; };
+		A9CFE5826C211828B6C7B43A /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS26.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		AC48A0CB0D8466B43F8F5D9C /* Assets.xcassets */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		AD0B4A3F447716D4966E1082 /* jubel-1080.mp4 */ = {isa = PBXFileReference; includeInIndex = 1; path = "jubel-1080.mp4"; sourceTree = "<group>"; };
+		B595D6FC80C3914A38CBA6A1 /* knaster-1.caf */ = {isa = PBXFileReference; includeInIndex = 1; path = "knaster-1.caf"; sourceTree = "<group>"; };
+		B9F413A12D87A6E24F3E010B /* LabelPainter.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = LabelPainter.swift; sourceTree = "<group>"; };
+		BC12AE62004C0DF31591F664 /* jubel-4k.mp4 */ = {isa = PBXFileReference; includeInIndex = 1; path = "jubel-4k.mp4"; sourceTree = "<group>"; };
+		CC9CCBAAD2723AD99AE5B1A7 /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		D381A97013C7E3004DCCD96E /* StageView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = StageView.swift; sourceTree = "<group>"; };
+		D9826AEC8B41BCCC1661C944 /* TelefonApp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = TelefonApp.swift; sourceTree = "<group>"; };
+		DAE8A3426E855486DB683DC5 /* knaster-2.caf */ = {isa = PBXFileReference; includeInIndex = 1; path = "knaster-2.caf"; sourceTree = "<group>"; };
+		F5B09FF9FB769873DA441395 /* jul.spar */ = {isa = PBXFileReference; includeInIndex = 1; path = jul.spar; sourceTree = "<group>"; };
+		F8DD9022CFFDFF710AE6F2BE /* FireSound.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = FireSound.swift; sourceTree = "<group>"; };
+		FD58F06EC6202C0E9476A116 /* HatColours.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = HatColours.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
-		06C649D3F9F6CCA2D33EB9ED /* Frameworks */ = {
+		59F7F7EA2E92A40071062D0E /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				2732A845EA4895F38D57EA45 /* Foundation.framework in Frameworks */,
+				D9C758490318F1AC2BE0CD80 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6262DCD3B970934365B1DCD3 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				ED0BC9CBA3F37331395922CA /* Foundation.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		0B162B6E9BA3A5713D12B35E /* Products */ = {
+		01E27C56872CAFC5E4D0FE6A /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				C01FD0A2F1ABBD55CB55C767 /* Brasa.app */,
+				9C3A67E1DABAF4103B82F023 /* Brasa.app */,
+				25BE48351E557AA5D89D3D02 /* BrasaTelefon.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
 		};
-		109557B2C2F77B45E54FCB9B = {
+		0DD4FFF771F94434B124777A /* Telefon */ = {
 			isa = PBXGroup;
 			children = (
-				0B162B6E9BA3A5713D12B35E /* Products */,
-				4B9BD691AAFC3535B3252858 /* Frameworks */,
-				24AA1CE54AD2E925728047AF /* Brasa */,
+				AC48A0CB0D8466B43F8F5D9C /* Assets.xcassets */,
+				2246702FE3B4E16B51B58942 /* ConnectView.swift */,
+				FD58F06EC6202C0E9476A116 /* HatColours.swift */,
+				2412EF87B9053A31C95AB762 /* HomeView.swift */,
+				CC9CCBAAD2723AD99AE5B1A7 /* Info.plist */,
+				0D4979E337EEE0F82130DA88 /* LinkClient.swift */,
+				A62FB20FC7FEBA2A7DB5E39D /* Look.swift */,
+				6E59DD4AEFAE861E21BF651F /* PhoneModel.swift */,
+				9D917C7445907C2EAB8A3FCE /* PreviewView.swift */,
+				D9826AEC8B41BCCC1661C944 /* TelefonApp.swift */,
+				73B1D3CCB227EF6170F0AC02 /* jul-still.jpg */,
+				9BBB7592F63F23D145F97CAF /* jul-still.spar */,
+				6B5C0618311F5382012F1134 /* nyar-still.jpg */,
+				7D214DD7D568FFAD27956B60 /* nyar-still.spar */,
 			);
+			name = Telefon;
+			path = Telefon;
 			sourceTree = "<group>";
 		};
-		148168E35007B68E5EBB4907 /* tvOS */ = {
+		395C4343E572F992B344F0A2 /* Shared */ = {
 			isa = PBXGroup;
 			children = (
-				E885BFAC677637421C12EC9B /* Foundation.framework */,
+				B9F413A12D87A6E24F3E010B /* LabelPainter.swift */,
+				694232CD2979ACF6A780D98A /* LabelTrack.swift */,
+				907D0A53A2117AE21196E92D /* Link.swift */,
+				492F5CBD4939E11DEBD98C5C /* Midnight.swift */,
+				2E7CE826CB2BAFAF6B7EA8CD /* Pacifico-Regular.ttf */,
+				A1A003146C767F086825CD2E /* Show.swift */,
+				1C9D539B2E1592FC2F74089B /* Stage.metal */,
+				68C25B5FF22281A138BBC923 /* StageRenderer.swift */,
 			);
-			name = tvOS;
+			name = Shared;
+			path = Shared;
 			sourceTree = "<group>";
 		};
-		24AA1CE54AD2E925728047AF /* Brasa */ = {
+		4A38B62DC03C6D4177879934 /* Film */ = {
 			isa = PBXGroup;
 			children = (
-				78AD86F096F416D24AC2E12D /* Assets.xcassets */,
-				81CF90A41F9F1B4B6447E3FE /* BrasaApp.swift */,
-				35F5C1C5216AD611FAB8866C /* ContentView.swift */,
-				00262E1BCC3968E1DB14F1A7 /* FireSound.swift */,
-				89F9C4A1DE50AE427AEB5996 /* FireplaceView.swift */,
-				B472AB63E2CAF777BAE4EAFE /* brasa-1080.mp4 */,
-				96F6A28EDBF5F0B0B8374064 /* brasa-4k.mp4 */,
-				B0FA477B92D7C7121AF2ED07 /* knaster-1.caf */,
-				A796199724FF090BA71A8AA8 /* knaster-2.caf */,
-				747E73A342C73AF2126F530D /* Info.plist */,
+				9367A0C358070DDCD5689E3E /* jul-4k.mp4 */,
+				32FE62460432F9D127734BA4 /* jul-1080.mp4 */,
+				F5B09FF9FB769873DA441395 /* jul.spar */,
+				30059ED42BF9CE38F5749CC7 /* nyar-4k.mp4 */,
+				69CB2318E696AD8ED2B0D548 /* nyar-1080.mp4 */,
+				222031C3D7E128F2008D7A67 /* nyar.spar */,
+				BC12AE62004C0DF31591F664 /* jubel-4k.mp4 */,
+				AD0B4A3F447716D4966E1082 /* jubel-1080.mp4 */,
+				7F074B18B4FF07C9924A1226 /* jubel.spar */,
+			);
+			name = Film;
+			path = Film;
+			sourceTree = "<group>";
+		};
+		4F48601BB3A28877E03B0CE8 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				D727BE5B85BB69F14ADB3E34 /* tvOS */,
+				AE9EA995D84C5A3106652BBD /* iOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		A2367566A2C2A95F63FABA5D /* Brasa */ = {
+			isa = PBXGroup;
+			children = (
+				6D1F3CBB0536C78C899AE515 /* Assets.xcassets */,
+				4A4A0465EE387E32B356D2E0 /* BrasaApp.swift */,
+				80C8629B0976AC9BD571404F /* Celebration.swift */,
+				8406D2DF722404073F9FBAF9 /* ContentView.swift */,
+				00E915B690CCE7A1C66DBB18 /* FilmPlayer.swift */,
+				F8DD9022CFFDFF710AE6F2BE /* FireSound.swift */,
+				1C00A963499DC1481303E193 /* Info.plist */,
+				58282291380F376E192F5EC3 /* LinkServer.swift */,
+				D381A97013C7E3004DCCD96E /* StageView.swift */,
+				3B29F3B195218263E4A8BEAF /* Theater.swift */,
+				B595D6FC80C3914A38CBA6A1 /* knaster-1.caf */,
+				DAE8A3426E855486DB683DC5 /* knaster-2.caf */,
 			);
 			name = Brasa;
 			path = Brasa;
 			sourceTree = "<group>";
 		};
-		4B9BD691AAFC3535B3252858 /* Frameworks */ = {
+		AE9EA995D84C5A3106652BBD /* iOS */ = {
 			isa = PBXGroup;
 			children = (
-				148168E35007B68E5EBB4907 /* tvOS */,
+				5895D1EAA9217CA14F333B4B /* Foundation.framework */,
 			);
-			name = Frameworks;
+			name = iOS;
+			sourceTree = "<group>";
+		};
+		CDE011B549BD3073CA08AD2F = {
+			isa = PBXGroup;
+			children = (
+				01E27C56872CAFC5E4D0FE6A /* Products */,
+				4F48601BB3A28877E03B0CE8 /* Frameworks */,
+				395C4343E572F992B344F0A2 /* Shared */,
+				A2367566A2C2A95F63FABA5D /* Brasa */,
+				0DD4FFF771F94434B124777A /* Telefon */,
+				4A38B62DC03C6D4177879934 /* Film */,
+			);
+			sourceTree = "<group>";
+		};
+		D727BE5B85BB69F14ADB3E34 /* tvOS */ = {
+			isa = PBXGroup;
+			children = (
+				A9CFE5826C211828B6C7B43A /* Foundation.framework */,
+			);
+			name = tvOS;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		A2025E42CFEE6D35E0737E05 /* Brasa */ = {
+		6A6498737EDF8D392A75C662 /* Brasa */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 988A895A5CDB1949033866C7 /* Build configuration list for PBXNativeTarget "Brasa" */;
+			buildConfigurationList = 5F55CE1CC282B53A5754EAB2 /* Build configuration list for PBXNativeTarget "Brasa" */;
 			buildPhases = (
-				24D949C9EDF9B6F41B09210B /* Sources */,
-				06C649D3F9F6CCA2D33EB9ED /* Frameworks */,
-				9A4C8DBC87884277B04B9D69 /* Resources */,
+				80B00753789A6872CBF51F0E /* Sources */,
+				6262DCD3B970934365B1DCD3 /* Frameworks */,
+				C5A0209C29A3116BFAA46452 /* Resources */,
 			);
 			buildRules = (
 			);
@@ -114,24 +268,44 @@
 			);
 			name = Brasa;
 			productName = Brasa;
-			productReference = C01FD0A2F1ABBD55CB55C767 /* Brasa.app */;
+			productReference = 9C3A67E1DABAF4103B82F023 /* Brasa.app */;
+			productType = "com.apple.product-type.application";
+		};
+		F63B806EE0958B3B63AF3600 /* BrasaTelefon */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BAFC4C66557C6AE9B6A90AC1 /* Build configuration list for PBXNativeTarget "BrasaTelefon" */;
+			buildPhases = (
+				10282257DDAB473E8DEE5A06 /* Sources */,
+				59F7F7EA2E92A40071062D0E /* Frameworks */,
+				9EC0CA3CF9D58D8D73AC16D2 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = BrasaTelefon;
+			productName = BrasaTelefon;
+			productReference = 25BE48351E557AA5D89D3D02 /* BrasaTelefon.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
-		BD80B3448555A510B0B3A7E6 /* Project object */ = {
+		7F62B5186E6B1BB5E45CAA8C /* Project object */ = {
 			isa = PBXProject;
 			attributes = {
 				LastSwiftUpdateCheck = 1600;
 				LastUpgradeCheck = 1600;
 				TargetAttributes = {
-					A2025E42CFEE6D35E0737E05 = {
+					6A6498737EDF8D392A75C662 = {
+						ProvisioningStyle = Automatic;
+					};
+					F63B806EE0958B3B63AF3600 = {
 						ProvisioningStyle = Automatic;
 					};
 				};
 			};
-			buildConfigurationList = D81245EA74B36553DCA8E609 /* Build configuration list for PBXProject "Brasa" */;
+			buildConfigurationList = 6FC8CE104A49C118C08C8E7D /* Build configuration list for PBXProject "Brasa" */;
 			compatibilityVersion = "Xcode 3.2";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
@@ -139,128 +313,130 @@
 				en,
 				Base,
 			);
-			mainGroup = 109557B2C2F77B45E54FCB9B;
+			mainGroup = CDE011B549BD3073CA08AD2F;
 			minimizedProjectReferenceProxies = 0;
 			preferredProjectObjectVersion = 100;
-			productRefGroup = 0B162B6E9BA3A5713D12B35E /* Products */;
+			productRefGroup = 01E27C56872CAFC5E4D0FE6A /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				A2025E42CFEE6D35E0737E05 /* Brasa */,
+				6A6498737EDF8D392A75C662 /* Brasa */,
+				F63B806EE0958B3B63AF3600 /* BrasaTelefon */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		9A4C8DBC87884277B04B9D69 /* Resources */ = {
+		9EC0CA3CF9D58D8D73AC16D2 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				34447A5A252523FC624371FE /* Assets.xcassets in Resources */,
-				957151D7016A12389F0AA802 /* brasa-1080.mp4 in Resources */,
-				DAE1D64FA0AE02EFE563E4B8 /* brasa-4k.mp4 in Resources */,
-				25E3407FEE181350291EA308 /* knaster-1.caf in Resources */,
-				953BF4A0911D56E4FB4CF3E8 /* knaster-2.caf in Resources */,
+				E15E6466941EC2A21168B262 /* Assets.xcassets in Resources */,
+				440217282157627877E62763 /* jul-still.jpg in Resources */,
+				EF85316FBB2B52111FF2E352 /* jul-still.spar in Resources */,
+				6FB0C9784287CBF15DCCD452 /* nyar-still.jpg in Resources */,
+				0564C85B918796F702E0762E /* nyar-still.spar in Resources */,
+				5138124F1FAEEF6772FC3F12 /* Pacifico-Regular.ttf in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C5A0209C29A3116BFAA46452 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				79F7D5B163566EB88DD7D1A7 /* Assets.xcassets in Resources */,
+				0617AF6D6D555556917ECD3B /* knaster-1.caf in Resources */,
+				69CDFA4E49928CE45FBC7A90 /* knaster-2.caf in Resources */,
+				1CCEA71028BEF122D08F67B9 /* Pacifico-Regular.ttf in Resources */,
+				DCFD60E0B985D91AFA03CBB8 /* jul-4k.mp4 in Resources */,
+				8D1AD8791B183A770CD3788D /* jul-1080.mp4 in Resources */,
+				7443EF19DDD6843E58F26884 /* jul.spar in Resources */,
+				99025E6FFCC500BBFBED6306 /* nyar-4k.mp4 in Resources */,
+				A14BDD40B07C5C7443EC48D9 /* nyar-1080.mp4 in Resources */,
+				29C92CC8F586D3EF54EEF766 /* nyar.spar in Resources */,
+				91D7A6C730C7E83D78220FD4 /* jubel-4k.mp4 in Resources */,
+				01A6CA4AAC010412BF5A59BC /* jubel-1080.mp4 in Resources */,
+				1C3315DCD2130D3883B1D751 /* jubel.spar in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
-		24D949C9EDF9B6F41B09210B /* Sources */ = {
+		10282257DDAB473E8DEE5A06 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				C290DB0FE40E0E3B3AE974AA /* BrasaApp.swift in Sources */,
-				22B3DBA0258936DF4192F191 /* ContentView.swift in Sources */,
-				13FE18C66AA18F1B0356B519 /* FireSound.swift in Sources */,
-				7F6C8C55D41B685F9BC11814 /* FireplaceView.swift in Sources */,
+				C5CE0ACD61BAA9C8A73316B0 /* ConnectView.swift in Sources */,
+				35DDFC04574040D3F203B9BD /* HatColours.swift in Sources */,
+				E77F196198225A33B9F707C6 /* HomeView.swift in Sources */,
+				8B37B29DC971A91E3E44DFD8 /* LinkClient.swift in Sources */,
+				516F6ED7060D262EE53EDCF9 /* Look.swift in Sources */,
+				04EAAB54792136FE1D4A4CCB /* PhoneModel.swift in Sources */,
+				EB8AFC294027F6F2577FC7F5 /* PreviewView.swift in Sources */,
+				C707C0BB35705F5BB2382D98 /* TelefonApp.swift in Sources */,
+				4470E9AD487AF4CEE6A2587F /* LabelPainter.swift in Sources */,
+				A5E76C215770E00ABD5CF6B9 /* LabelTrack.swift in Sources */,
+				67A2FBD96894CEE3298E8662 /* Link.swift in Sources */,
+				2D320E1393204AA963570B11 /* Midnight.swift in Sources */,
+				34F50F73A8615520C9F33416 /* Show.swift in Sources */,
+				31D83534D12CDF0CE5CE2638 /* Stage.metal in Sources */,
+				29E25C03AEF66FF9F546F3EF /* StageRenderer.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		80B00753789A6872CBF51F0E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DF0B6A250ED3E156D9D153CF /* BrasaApp.swift in Sources */,
+				29F1BC87E664AD085F25701C /* Celebration.swift in Sources */,
+				86B85EDFF41E8B24A1A2A850 /* ContentView.swift in Sources */,
+				4998E8C8FA606D44E98A62EA /* FilmPlayer.swift in Sources */,
+				5D9F6B81FAFBE143464CBEDD /* FireSound.swift in Sources */,
+				8FF1DC4737E8B3AB37E0F1D4 /* LinkServer.swift in Sources */,
+				992B70C9C8DA1EECDC0BDF97 /* StageView.swift in Sources */,
+				EF9C6E28AEC619195EEA9C7D /* Theater.swift in Sources */,
+				BA7FA6BD1768FBA20EECAC1A /* LabelPainter.swift in Sources */,
+				3E9B9D525C09527A2C1DAB77 /* LabelTrack.swift in Sources */,
+				E692846E107647C936E04013 /* Link.swift in Sources */,
+				11AD536B054C277692F04FFA /* Midnight.swift in Sources */,
+				886E6692B6E76CEF49BF9D90 /* Show.swift in Sources */,
+				C4FEDFF6E7C6E5066CCC5671 /* Stage.metal in Sources */,
+				FDDA2E0DD99433A6D46EB76C /* StageRenderer.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin XCBuildConfiguration section */
-		6E4B5BDCDC1BC9EA2714ACE6 /* Release */ = {
+		18E9FEEF4C9DAC425E14308E /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				ALWAYS_SEARCH_USER_PATHS = NO;
-				CLANG_ANALYZER_NONNULL = YES;
-				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
-				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
-				CLANG_CXX_LIBRARY = "libc++";
-				CLANG_ENABLE_MODULES = YES;
-				CLANG_ENABLE_OBJC_ARC = YES;
-				CLANG_ENABLE_OBJC_WEAK = YES;
-				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
-				CLANG_WARN_BOOL_CONVERSION = YES;
-				CLANG_WARN_COMMA = YES;
-				CLANG_WARN_CONSTANT_CONVERSION = YES;
-				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
-				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
-				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
-				CLANG_WARN_EMPTY_BODY = YES;
-				CLANG_WARN_ENUM_CONVERSION = YES;
-				CLANG_WARN_INFINITE_RECURSION = YES;
-				CLANG_WARN_INT_CONVERSION = YES;
-				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
-				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
-				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
-				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
-				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
-				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
-				CLANG_WARN_STRICT_PROTOTYPES = YES;
-				CLANG_WARN_SUSPICIOUS_MOVE = YES;
-				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
-				CLANG_WARN_UNREACHABLE_CODE = YES;
-				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
-				COPY_PHASE_STRIP = NO;
-				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
-				ENABLE_NS_ASSERTIONS = NO;
-				ENABLE_STRICT_OBJC_MSGSEND = YES;
-				GCC_C_LANGUAGE_STANDARD = gnu11;
-				GCC_NO_COMMON_BLOCKS = YES;
-				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
-				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
-				GCC_WARN_UNDECLARED_SELECTOR = YES;
-				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
-				GCC_WARN_UNUSED_FUNCTION = YES;
-				GCC_WARN_UNUSED_VARIABLE = YES;
-				MTL_ENABLE_DEBUG_INFO = NO;
-				MTL_FAST_MATH = YES;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SDKROOT = appletvos;
-				SWIFT_COMPILATION_MODE = wholemodule;
-				SWIFT_OPTIMIZATION_LEVEL = "-O";
-				SWIFT_VERSION = 5.0;
-				TVOS_DEPLOYMENT_TARGET = 16.0;
-			};
-			name = Release;
-		};
-		88F8291E1C91E12174934BD6 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = "App Icon & Top Shelf Image";
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = 9R6F4TGQF5;
 				ENABLE_PREVIEWS = NO;
 				GENERATE_INFOPLIST_FILE = NO;
-				INFOPLIST_FILE = Brasa/Info.plist;
+				INFOPLIST_FILE = Telefon/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
-				MARKETING_VERSION = 1.0.0;
+				MARKETING_VERSION = 1.1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = se.agiletransition.brasa;
 				PRODUCT_NAME = Brasa;
-				SDKROOT = appletvos;
-				SUPPORTED_PLATFORMS = "appletvos appletvsimulator";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = 3;
-				TVOS_DEPLOYMENT_TARGET = 16.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				VALIDATE_PRODUCT = YES;
 			};
-			name = Debug;
+			name = Release;
 		};
-		A7B460C82061D659A1BDFB45 /* Debug */ = {
+		2C1A052125840F470BE75AB2 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -315,15 +491,13 @@
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				SDKROOT = appletvos;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 				SWIFT_VERSION = 5.0;
-				TVOS_DEPLOYMENT_TARGET = 16.0;
 			};
 			name = Debug;
 		};
-		BA49D7931938717D77BAD8AA /* Release */ = {
+		5C6EAD3C66195118FD3FCAAE /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = "App Icon & Top Shelf Image";
@@ -335,7 +509,109 @@
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = Brasa/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
-				MARKETING_VERSION = 1.0.0;
+				MARKETING_VERSION = 1.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = se.agiletransition.brasa;
+				PRODUCT_NAME = Brasa;
+				SDKROOT = appletvos;
+				SUPPORTED_PLATFORMS = "appletvos appletvsimulator";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 3;
+				TVOS_DEPLOYMENT_TARGET = 16.0;
+			};
+			name = Debug;
+		};
+		ABACF602F4A868889BF7BE4A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		E42991A719FE9DB63E0C46BC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 9R6F4TGQF5;
+				ENABLE_PREVIEWS = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Telefon/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = se.agiletransition.brasa;
+				PRODUCT_NAME = Brasa;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		E50104499F0E85552CB39E38 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "App Icon & Top Shelf Image";
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 9R6F4TGQF5;
+				ENABLE_PREVIEWS = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Brasa/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = se.agiletransition.brasa;
 				PRODUCT_NAME = Brasa;
 				SDKROOT = appletvos;
@@ -350,25 +626,34 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		988A895A5CDB1949033866C7 /* Build configuration list for PBXNativeTarget "Brasa" */ = {
+		5F55CE1CC282B53A5754EAB2 /* Build configuration list for PBXNativeTarget "Brasa" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				BA49D7931938717D77BAD8AA /* Release */,
-				88F8291E1C91E12174934BD6 /* Debug */,
+				E50104499F0E85552CB39E38 /* Release */,
+				5C6EAD3C66195118FD3FCAAE /* Debug */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		D81245EA74B36553DCA8E609 /* Build configuration list for PBXProject "Brasa" */ = {
+		6FC8CE104A49C118C08C8E7D /* Build configuration list for PBXProject "Brasa" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				A7B460C82061D659A1BDFB45 /* Debug */,
-				6E4B5BDCDC1BC9EA2714ACE6 /* Release */,
+				2C1A052125840F470BE75AB2 /* Debug */,
+				ABACF602F4A868889BF7BE4A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		BAFC4C66557C6AE9B6A90AC1 /* Build configuration list for PBXNativeTarget "BrasaTelefon" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				18E9FEEF4C9DAC425E14308E /* Release */,
+				E42991A719FE9DB63E0C46BC /* Debug */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
 	};
-	rootObject = BD80B3448555A510B0B3A7E6 /* Project object */;
+	rootObject = 7F62B5186E6B1BB5E45CAA8C /* Project object */;
 }

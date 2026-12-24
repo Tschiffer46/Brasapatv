@@ -1,52 +1,76 @@
 import SwiftUI
 
 struct ContentView: View {
-    @ObservedObject var sound: FireSound
-    @State private var hint: String?
-    @State private var hintTask: Task<Void, Never>?
+    @ObservedObject var theater: Theater
 
     var body: some View {
-        ZStack(alignment: .bottom) {
+        ZStack {
             Color.black
-            FireplaceView()
-            if let hint {
-                Text(hint)
-                    .font(.system(size: 34, weight: .medium))
-                    .foregroundStyle(.white)
-                    .padding(.horizontal, 40)
-                    .padding(.vertical, 20)
-                    .background(.black.opacity(0.65), in: Capsule())
-                    .padding(.bottom, 80)
-                    .transition(.opacity)
+            StageView(moment: theater.moment, names: theater.show.names)
+            if theater.moment.celebrating {
+                Celebration().transition(.opacity)
+            }
+            if let figure = theater.moment.figure {
+                Text("\(figure)")
+                    .font(.custom("Pacifico-Regular", size: 430))
+                    .foregroundColor(Color(red: 0.99, green: 0.86, blue: 0.55))
+                    .shadow(color: .black.opacity(0.7), radius: 24)
+                    .id(figure)
+                    .transition(.asymmetric(insertion: .scale(scale: 1.35).combined(with: .opacity), removal: .opacity))
+                    .padding(.bottom, 60)
+            }
+            if theater.showsCode {
+                VStack {
+                    Spacer()
+                    CodeSign(code: theater.server.code, connected: theater.phones > 0, sound: theater.show.sound)
+                        .padding(.bottom, 60)
+                }
+                .transition(.opacity)
             }
         }
+        .animation(.easeOut(duration: 0.25), value: theater.moment.figure)
+        .animation(.easeInOut(duration: 1), value: theater.moment.celebrating)
         .ignoresSafeArea()
         .focusable()
         .focusEffectDisabledIfAvailable()
-        .onTapGesture { toggleSound() }
-        .onPlayPauseCommand { toggleSound() }
-        .onAppear { show("Tryck för att slå av eller på ljudet", seconds: 5) }
+        .onTapGesture { theater.flashCode() }
+        .onPlayPauseCommand {
+            theater.toggleSound()
+            theater.flashCode(seconds: 4)
+        }
         .accessibilityElement()
         .accessibilityLabel("Brasa")
-        .accessibilityHint("Tryck för att slå av eller på ljudet")
+        .accessibilityHint("Tryck för att visa koden till telefonen")
         .accessibilityAddTraits(.isButton)
     }
+}
 
-    private func toggleSound() {
-        sound.isOn.toggle()
-        show(sound.isOn ? "Ljud på" : "Ljud av", seconds: 2)
-    }
+/// The sign with the code for the phone.
+private struct CodeSign: View {
+    let code: String
+    let connected: Bool
+    let sound: Bool
 
-    // The text goes away on its own: a caption left on screen all evening is
-    // both ugly and a burn-in risk on an OLED.
-    private func show(_ text: String, seconds: Double) {
-        hintTask?.cancel()
-        withAnimation(.easeInOut(duration: 0.4)) { hint = text }
-        hintTask = Task { @MainActor in
-            try? await Task.sleep(nanoseconds: UInt64(seconds * 1_000_000_000))
-            guard !Task.isCancelled else { return }
-            withAnimation(.easeInOut(duration: 0.8)) { hint = nil }
+    var body: some View {
+        HStack(spacing: 44) {
+            Text(code.map(String.init).joined(separator: " "))
+                .font(.system(size: 76, weight: .semibold, design: .rounded).monospacedDigit())
+                .accessibilityLabel("Kod \(code)")
+            VStack(alignment: .leading, spacing: 8) {
+                Text(connected ? "Telefonen är ansluten" : "Öppna appen på telefonen och skriv koden")
+                    .font(.system(size: 34, weight: .medium))
+                Text(connected ? "Fler telefoner kan ansluta med koden." : "Telefonen ska vara på samma wifi som tv:n.")
+                    .font(.system(size: 28))
+                    .opacity(0.75)
+                Text(sound ? "Spela/pausa stänger av ljudet." : "Spela/pausa slår på ljudet.")
+                    .font(.system(size: 28))
+                    .opacity(0.75)
+            }
         }
+        .foregroundColor(.white)
+        .padding(.horizontal, 56)
+        .padding(.vertical, 34)
+        .background(Color.black.opacity(0.78), in: RoundedRectangle(cornerRadius: 34, style: .continuous))
     }
 }
 

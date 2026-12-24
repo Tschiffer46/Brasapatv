@@ -14,7 +14,7 @@
             buildForAnalyzing = "YES">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "A2025E42CFEE6D35E0737E05"
+               BlueprintIdentifier = "6A6498737EDF8D392A75C662"
                BuildableName = "Brasa.app"
                BlueprintName = "Brasa"
                ReferencedContainer = "container:Brasa.xcodeproj">
@@ -30,7 +30,7 @@
       <MacroExpansion>
          <BuildableReference
             BuildableIdentifier = "primary"
-            BlueprintIdentifier = "A2025E42CFEE6D35E0737E05"
+            BlueprintIdentifier = "6A6498737EDF8D392A75C662"
             BuildableName = "Brasa.app"
             BlueprintName = "Brasa"
             ReferencedContainer = "container:Brasa.xcodeproj">
@@ -53,7 +53,7 @@
          runnableDebuggingMode = "0">
          <BuildableReference
             BuildableIdentifier = "primary"
-            BlueprintIdentifier = "A2025E42CFEE6D35E0737E05"
+            BlueprintIdentifier = "6A6498737EDF8D392A75C662"
             BuildableName = "Brasa.app"
             BlueprintName = "Brasa"
             ReferencedContainer = "container:Brasa.xcodeproj">
@@ -70,7 +70,7 @@
          runnableDebuggingMode = "0">
          <BuildableReference
             BuildableIdentifier = "primary"
-            BlueprintIdentifier = "A2025E42CFEE6D35E0737E05"
+            BlueprintIdentifier = "6A6498737EDF8D392A75C662"
             BuildableName = "Brasa.app"
             BlueprintName = "Brasa"
             ReferencedContainer = "container:Brasa.xcodeproj">

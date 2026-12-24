@@ -12,6 +12,9 @@ xcuserdata/
 # Sätts ihop ur media/ av scripts/join-media.sh
 ios/Brasa/brasa-4k.mp4
 
+# Filmerna är för stora för git, se docs/filmen.md. Små provfilmer ligger i tests/film.
+ios/Film/
+
 # Namn på personer och banderollens text: repot är publikt
 names.txt
 tomtar.txt

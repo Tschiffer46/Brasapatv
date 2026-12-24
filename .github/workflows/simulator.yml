@@ -1,11 +1,11 @@
-# Builds the app for the Apple TV simulator and takes screenshots of it, so a
-# change can be looked at without a Mac. No secrets, no signing: the build for
-# TestFlight is made by EAS (see README).
+# Builds both apps, starts them in an Apple TV simulator and an iPhone simulator
+# and lets them find each other, so a change can be looked at without a Mac. No
+# secrets, no signing: the builds for TestFlight are made by EAS (see README).
 name: Simulator
 
 on:
   push:
-    paths: ['ios/**', '.github/workflows/simulator.yml']
+    paths: ['ios/**', 'tests/**', 'scripts/test*.sh', '.github/workflows/simulator.yml']
   workflow_dispatch:
 
 permissions:
@@ -18,38 +18,26 @@ concurrency:
 jobs:
   run:
     runs-on: macos-15
-    timeout-minutes: 30
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
-      - run: scripts/join-media.sh
+      - run: scripts/test-films.sh
       - name: Build
         run: |
           set -o pipefail
           xcodebuild -version
-          xcodebuild -project ios/Brasa.xcodeproj -scheme Brasa -configuration Release \
-            -sdk appletvsimulator -destination 'generic/platform=tvOS Simulator' \
-            -derivedDataPath build CODE_SIGNING_ALLOWED=NO build | tail -60
-      - name: Run and take screenshots
-        run: |
-          set -e
-          id=$(xcrun simctl list devices available -j | python3 -c "
-          import json, sys
-          d = json.load(sys.stdin)['devices']
-          tv = [x for k, v in d.items() if 'tvOS' in k for x in v if '4K' in x['name']]
-          print(tv[-1]['udid'])")
-          xcrun simctl boot "$id"
-          xcrun simctl bootstatus "$id" -b
-          xcrun simctl install "$id" build/Build/Products/Release-appletvsimulator/Brasa.app
-          xcrun simctl launch "$id" se.agiletransition.brasa
-          # Counted from the launch, not from the start of the boot.
-          SECONDS=0
-          mkdir shots
-          # 100 s: past the end of the 82 s loop.
-          for s in 5 15 95 100; do
-            while [ $SECONDS -lt $s ]; do sleep 1; done
-            xcrun simctl io "$id" screenshot "shots/$s.png"
-          done
-          xcrun simctl spawn "$id" launchctl list | grep brasa
+          build() {
+            xcodebuild -project ios/Brasa.xcodeproj -scheme "$1" -configuration Release -sdk "$2" \
+              -destination "generic/platform=$3" -derivedDataPath build CODE_SIGNING_ALLOWED=NO build > "$1.log" 2>&1 \
+              || { grep -E 'error:|warning: .*(will never|deprecated)' "$1.log" | sort -u | head -60; tail -5 "$1.log"; return 1; }
+            grep -E 'warning:' "$1.log" | sort -u | head -20 || true
+          }
+          status=0
+          build Brasa appletvsimulator 'tvOS Simulator' || status=1
+          build BrasaTelefon iphonesimulator 'iOS Simulator' || status=1
+          exit $status
+      - name: Run
+        run: scripts/test-simulators.sh
       - uses: actions/upload-artifact@v4
         if: always()
         with:
