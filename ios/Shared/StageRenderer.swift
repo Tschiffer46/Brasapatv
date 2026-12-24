@@ -157,8 +157,8 @@ final class StageRenderer {
         switch film {
         case let .video(luma, chroma, tenBit):
             // Video range. Ten-bit samples sit in the upper bits of 16.
-            u.luma = tenBit ? [65535 / 64 / 876, -64 / 876] : [255 / 219, -16 / 219]
-            u.chroma = tenBit ? [65535 / 64 / 896, -512 / 896] : [255 / 224, -128 / 224]
+            u.luma = tenBit ? SIMD2<Float>(65535.0 / 64 / 876, -64.0 / 876) : SIMD2<Float>(255.0 / 219, -16.0 / 219)
+            u.chroma = tenBit ? SIMD2<Float>(65535.0 / 64 / 896, -512.0 / 896) : SIMD2<Float>(255.0 / 224, -128.0 / 224)
             e.setFragmentTexture(luma, index: 0)
             e.setFragmentTexture(chroma, index: 1)
         case let .still(t):

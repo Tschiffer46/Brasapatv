@@ -23,6 +23,7 @@ i repot är brasan utan pynt, samma som i bygge 5.
 
 ## Närmast
 
-1. En enkel tv-app och iPhone-app till nyårsafton, se [docs/plan.md](docs/plan.md).
+1. En enkel tv-app och iPhone-app till nyårsafton, se [docs/appen.md](docs/appen.md).
+   Koden finns här och byggs i simulator. Den är inte ute i TestFlight än.
 2. Namn på produkten och ett privat repo, 25 december.
 3. Kontrollera eldklippets licens innan något säljs.

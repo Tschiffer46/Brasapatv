@@ -80,13 +80,15 @@ final class StageUIView: UIView {
     func show(film name: String, soon: String?) {
         wanted = name
         if name != reel?.name {
-            if next?.name != name { next = load(name) }
-            next?.player.play()
+            if upcoming?.name != name { upcoming = load(name) }
+            upcoming?.player.play()
             // Midnight does not wait for a curtain, and the first film has
             // nothing to draw it over.
             if reel != nil, name != Moment.Film.jubel.rawValue, case .open = curtain { curtain = .closing(CACurrentMediaTime()) }
-        } else if let soon, next?.name != soon, soon != name {
-            next = load(soon)
+        } else if let soon, soon != name {
+            if upcoming?.name != soon { upcoming = load(soon) }
+        } else {
+            upcoming = nil      // changed back before it was shown
         }
     }
 
@@ -160,7 +162,7 @@ final class StageUIView: UIView {
                 light = 0
             }
             reel = made
-            next = nil
+            upcoming = nil
             renderer.use(made.track.header)
             last = (film.0, made.track.frame(picture.number), film.1)
             draw(light)

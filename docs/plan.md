@@ -1,6 +1,6 @@
 # Plan: från julbrasa till app för tv och telefon
 
-Skriven 24 december 2026. Inget av detta är byggt än.
+Skriven 24 december 2026.
 
 ## Först: en enkel version till nyårsafton
 
@@ -13,9 +13,19 @@ Skriven 24 december 2026. Inget av detta är byggt än.
 Nissarna renderas i förväg **utan** namn, och tv:n skriver dit namnen. Då blir de lika
 fina som i filmen, och det svåraste i planen (att rita allt i realtid) kan vänta.
 
-Föreslaget men inte beslutat än: teman jul och nyår vid samma brasa, telefon och tv på
-samma wifi utan server, och vännerna som testare via TestFlight. Apple granskar appen
-innan vänner kan bjudas in, och det kan gå långsammare under helgerna.
+Beslutat 24 december:
+
+| Fråga | Svar |
+|---|---|
+| Vem ska ha den? | Jag och vänner, via TestFlight |
+| Teman | Jul och nyår vid samma brasa, med nedräkning till tolvslaget |
+| Nät | Telefon och tv på samma wifi, ingen server |
+| Modeller | Även äldre: Apple TV från 2015 (tvOS 16), iPhone från 6s (iOS 15) |
+
+Apple granskar appen innan vänner kan bjudas in, och det kan gå långsammare under
+helgerna. Den behöver därför skickas in senast den 28 december.
+
+Hur den är byggd: [appen.md](appen.md).
 
 Resten av dokumentet är planen på längre sikt.
 
@@ -78,6 +88,5 @@ i dagens film, och att tv:n bara lägger på texten.
 ## Öppet
 
 - Ett privat repo och ett namn på produkten kommer den 25 december. Till dess byggs den här.
-- Vilka modeller av Apple TV och iPhone? Förslag: bara de med senaste systemet.
 - Köp per tema eller prenumeration? Förslag: köp per tema, och aldrig reklam.
 - Eldklippets licens är inte kontrollerad för en app som säljs. Säkrast är att filma en egen eld.

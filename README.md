@@ -1,9 +1,11 @@
 # Brasa
 
-En julbrasa för Apple TV. Ingen reklam, inget konto, inget nät: filmen och ljudet
-ligger i appen. Öppna appen, så brinner det tills du stänger den.
+En brasa för Apple TV med tio nissar framför. Från telefonen väljer man tema, skriver
+banderollen och namnger nissarna, och tv:n ändras direkt. På nyårsafton räknar den ner
+till tolvslaget. Ingen reklam, inget konto och ingen server.
 
-- **Klicka** eller tryck **play/paus** på fjärrkontrollen: ljudet av och på (valet sparas).
+- **Klicka** på fjärrkontrollen: koden till telefonen visas.
+- **Play/paus:** ljudet av och på.
 - Musik från en annan app fortsätter att spela. Brasan lägger bara sitt knaster ovanpå.
 - Skärmsläckaren går inte igång medan brasan visas.
 
@@ -11,25 +13,22 @@ ligger i appen. Öppna appen, så brinner det tills du stänger den.
 
 | Del | Var |
 |---|---|
-| Appen (SwiftUI, tvOS 16 och senare) | `ios/Brasa/` |
+| Tv-appen (tvOS 16 och senare) | `ios/Brasa/` |
+| Telefonappen (iOS 15 och senare) | `ios/Telefon/` |
+| Det de delar | `ios/Shared/` |
+| Hur det fungerar | [docs/appen.md](docs/appen.md) |
 | Xcode-projektet, genereras utan Mac | `scripts/make-project.rb` |
-| Ikon och toppbild, ritas ur en bildruta | `scripts/make-assets.py` |
-| 4K-filmen i delar (GitHubs gräns är 100 MB), sätts ihop vid bygget | `media/`, `scripts/join-media.sh` |
-| Så gjordes filmen | `scripts/video/` |
-| Julstrumporna med namn (ingår inte i filmen här) | `scripts/strumpor/` |
-| Tomtarna med namn på luvorna (ingår inte i filmen här) | `scripts/tomtar/` |
-| Banderollen och de tio nissarna (ingår inte i filmen här) | `scripts/nissar/` |
-| Vänta på bygget, kontrollera filmen, skicka till Apple | `scripts/testflight/ship.sh` |
-| Bygget för TestFlight | `eas.json`, `.eas/build/brasa-tvos.yml` |
-| Provkörning i simulator med skärmbilder | `.github/workflows/simulator.yml` |
+| Prov på Linux och i simulatorer | `scripts/test.sh`, `.github/workflows/simulator.yml` |
+| Bygget för TestFlight | `eas.json`, `.eas/build/` |
+| Hur filmerna gjordes | `scripts/video/`, `scripts/nissar/` |
+| Tidigare pynt: strumpor, tomtar | `scripts/strumpor/`, `scripts/tomtar/` |
+| Filmen i bygge 5, i delar | `media/`, `scripts/join-media.sh` |
 
 Läget just nu: [STATUS.md](STATUS.md). Vart det är på väg: [docs/plan.md](docs/plan.md).
 Regler och lärdomar: [CLAUDE.md](CLAUDE.md).
 
-Kör `scripts/join-media.sh` före `make-project.rb` eller Xcode, annars saknas 4K-filmen.
-
-Appen har `brasa-4k.mp4` (HEVC, 10 bitar) för Apple TV 4K och `brasa-1080.mp4`
-(H.264) för Apple TV HD och 1080p-tv. Den väljer själv.
+Filmerna ligger inte i git. `scripts/test-films.sh` lägger små provfilmer på plats så
+att det går att bygga ändå.
 
 ## Ny version till TestFlight
 
@@ -37,8 +36,15 @@ Kräver inloggning hos Expo (kontot `tschiffer46`, projektet `brasa`). Certifika
 profil och Apple-nyckel ligger där, inget av det finns i repot.
 
 ```bash
-npx eas-cli build -p ios --profile production --auto-submit
+npx eas-cli build -p ios --profile production --auto-submit   # tv
 ```
+
+```bash
+npx eas-cli build -p ios --profile telefon --auto-submit      # telefon
+```
+
+Båda har samma identitet hos Apple men var sin profil, och Expo minns bara en profil i
+taget. Den måste bytas mellan byggena.
 
 Steg för steg, även med ny film: [docs/ny-version.md](docs/ny-version.md).
 
