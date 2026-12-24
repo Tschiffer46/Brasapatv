@@ -5,8 +5,8 @@ iPhone-app väljer tema och skriver namnen. Läs [STATUS.md](STATUS.md) för lä
 [docs/appen.md](docs/appen.md) för hur apparna är byggda, [docs/ny-version.md](docs/ny-version.md) för hur en
 ny version görs och [docs/plan.md](docs/plan.md) för vart det är på väg.
 
-Thomas äger appen. Han har ingen lokal klon och arbetar från telefonen, så allt som
-kräver en dator görs i molnet. Dokument och commits är på svenska, kod och kommentarer
+Ägaren har ingen lokal klon och arbetar från telefonen, så allt som kräver en dator görs
+i molnet. Dokument och commits är på svenska, kod och kommentarer
 på engelska.
 
 ## Regler
