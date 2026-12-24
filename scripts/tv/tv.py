@@ -48,7 +48,9 @@ def enc(l): return (np.sqrt(np.clip(l/8,0,1))*255+.5).astype(np.uint8)
 def label(L):
     p=up(L.mesh,VW,VH)-np.float32([L.x0,L.y0]); s=cv2.remap(np.dstack([L.M,L.see]),p[...,0],p[...,1],cv2.INTER_LINEAR,borderMode=cv2.BORDER_CONSTANT); a=s[...,2]; q=s[...,:2]/np.maximum(a,1e-3)[...,None]
     ok=(np.abs(q[...,0]-uv_v[...,0])<.022)&(np.abs(q[...,1]-uv_v[...,1])<.09); vis=np.clip(a*s[...,3]*ok,0,1)
-    w=L.M[...,2]*L.see; k=cv2.GaussianBlur(np.dstack([L.lit*w[...,None],L.wr*w[...,None],w]),(0,0),4)+1e-6*cv2.GaussianBlur(np.dstack([L.lit*L.M[...,2:3],L.wr*L.M[...,2:3],L.M[...,2]]),(0,0),30)
+    # Where the wool is hidden its light comes from the nearest wool in sight. A wide blur, done small: at full size it took two thirds of the film's time.
+    H,W=L.see.shape; m=L.M[...,2:3]; far=np.dstack([cv2.resize(cv2.GaussianBlur(cv2.resize(z,(W//6,H//6),interpolation=cv2.INTER_AREA),(0,0),5),(W,H),interpolation=cv2.INTER_LINEAR) for z in (np.dstack([L.lit*m,m]),L.wr*m)])[...,[0,1,2,4,5,6,3]]
+    w=L.M[...,2]*L.see; k=cv2.GaussianBlur(np.dstack([L.lit*w[...,None],L.wr*w[...,None],w]),(0,0),4)+1e-6*far
     p=up(L.mesh,LW,LH)-np.float32([L.x0,L.y0]); k=cv2.remap(k,p[...,0],p[...,1],cv2.INTER_LINEAR,borderMode=cv2.BORDER_REPLICATE); k=k/np.maximum(k[...,6:7],1e-9)
     li=np.dstack([enc((k[...,:3]/(ALB[L.g]+SH))[...,::-1]),(np.clip(k[...,3:6].mean(-1),0,1)*255+.5).astype(np.uint8)]); return L.mesh,li,(vis*255+.5).astype(np.uint8)
 # the banner: its wool is lit by the still room and by the flickering fire

@@ -21,6 +21,16 @@ i repot är brasan utan pynt, samma som i bygge 5.
 - Båda filmerna i det färdiga bygget är desamma som de som räknades ut.
 - Bilder ur varje scen är granskade för hand. Hela filmen är inte sedd i realtid på en tv.
 
+## Kontrollerat i nyårsversionen (tv och iPhone)
+
+- Förbindelsen, på en Mac i GitHub Actions: rätt kod, fel kod (besked på 0,1 sekunder),
+  ändringar åt båda hållen, tv:n stängs och kommer tillbaka, tio fel på en minut.
+- Nedräkningen, sekund för sekund genom hela nyårsafton.
+- Texten på mössorna mot kvällens film: i snitt 3,7 av 255 i skillnad.
+
+Inte kontrollerat än: hela filmerna utan namn, en riktig Apple TV, en riktig iPhone och
+de äldsta modellerna.
+
 ## Närmast
 
 1. En enkel tv-app och iPhone-app till nyårsafton, se [docs/appen.md](docs/appen.md).
