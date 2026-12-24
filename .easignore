@@ -1,7 +1,8 @@
 # What is sent to EAS. As .gitignore, but the films have to come along.
 .git
 node_modules/
-build/
+# Only the one at the top: .eas/build has to come along.
+/build/
 ios/build/
 DerivedData/
 media/
