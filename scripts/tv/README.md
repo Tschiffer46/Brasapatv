@@ -16,6 +16,7 @@ direkt härifrån.
 | Telefonens stillbilder, och provfilmerna i `tests/film` | `still.py`, `provfilm.py` |
 | Samma räknesätt som tv:n, i Python, för att kontrollera ett spår | `paint.py` |
 | Titta på färdiga rutor med påhittade namn insydda | `filmtitt.py` |
+| Mäta skillnaden mellan rutorna runt en skarv | `fog.py` |
 
 `track.py` skriver det som `ios/Shared/LabelTrack.swift` läser. Ändra dem tillsammans och
 kör `scripts/test.sh <spår> <rådata>`.

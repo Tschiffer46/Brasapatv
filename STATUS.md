@@ -35,8 +35,12 @@ Tv-appen låg på hemskärmen efter en omstart i två körningar av tre. Provfil
 sekunder långa och blev tjugotusen bitar i spelaren. Med högst sexhundra bitar har det
 inte hänt igen, men någon annan bekräftelse på orsaken finns inte.
 
-Inte kontrollerat än: hela filmerna utan namn, en riktig Apple TV, en riktig iPhone och
-iOS 15.
+- De tre filmerna utan namn: rutor ur varje fjärdedel, skarven där de börjar om och
+  appens läsning av textspåret, ruta för ruta. Jul och nyår är 163 sekunder, jublet 82.
+  Tillsammans 1,1 GB. De ligger inte i git.
+
+Inte kontrollerat än: en riktig Apple TV, en riktig iPhone, iOS 15 och hela filmerna
+inne i appen.
 
 ## Närmast
 
