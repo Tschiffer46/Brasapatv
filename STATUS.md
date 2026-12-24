@@ -27,13 +27,20 @@ i repot är brasan utan pynt, samma som i bygge 5.
   ändringar åt båda hållen, tv:n stängs och kommer tillbaka, tio fel på en minut.
 - Nedräkningen, sekund för sekund genom hela nyårsafton.
 - Texten på mössorna mot kvällens film: i snitt 3,7 av 255 i skillnad.
+- Båda apparna tillsammans i simulator: första start, ihopkoppling, byte till nyår, fel
+  kod, nedräkning, tolvslag och tillbaka. På Apple TV 4K med iPhone 16 (system 18) och på
+  Apple TV HD från 2015 med iPhone 8 (system 16).
+
+Tv-appen låg på hemskärmen efter en omstart i två körningar av tre. Provfilmerna är två
+sekunder långa och blev tjugotusen bitar i spelaren. Med högst sexhundra bitar har det
+inte hänt igen, men någon annan bekräftelse på orsaken finns inte.
 
 Inte kontrollerat än: hela filmerna utan namn, en riktig Apple TV, en riktig iPhone och
-de äldsta modellerna.
+iOS 15.
 
 ## Närmast
 
 1. En enkel tv-app och iPhone-app till nyårsafton, se [docs/appen.md](docs/appen.md).
-   Koden finns här och byggs i simulator. Den är inte ute i TestFlight än.
+   Koden finns här och är provad i simulator. Den är inte ute i TestFlight än.
 2. Namn på produkten och ett privat repo, 25 december.
 3. Kontrollera eldklippets licens innan något säljs.
