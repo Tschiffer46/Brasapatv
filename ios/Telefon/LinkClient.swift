@@ -122,7 +122,7 @@ final class LinkClient: ObservableObject {
         made.onWaiting = { [weak self] error in
             Task { @MainActor in
                 guard let self, mine == self.attempt else { return }
-                if case .tls = error { self.lost(error, wasReady: false) }
+                if Self.meansWrongCode(error) { self.lost(error, wasReady: false) }
             }
         }
         made.onMessage = { [weak self] message in
