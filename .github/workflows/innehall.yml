@@ -1,0 +1,23 @@
+# Reads the list of events the way the app does. Something wrong here stops
+# nobody's TV: the apps keep the list they have.
+name: Årets händelser
+on:
+  push:
+    paths: ['innehall/**', '.github/workflows/innehall.yml']
+  pull_request:
+    paths: ['innehall/**', '.github/workflows/innehall.yml']
+permissions:
+  contents: read
+jobs:
+  kontroll:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: innehall
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - run: |
+          git show HEAD~1:innehall/handelser.json > /tmp/forut.json 2>/dev/null || true
+          python3 kontroll.py /tmp/forut.json
