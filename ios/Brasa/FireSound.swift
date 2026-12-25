@@ -4,17 +4,18 @@ import AVFoundation
 /// have different lengths, so the mix only repeats after more than an hour.
 @MainActor
 final class FireSound: ObservableObject {
-    /// Part of the show, and saved with it.
-    var isOn = true {
+    @Published var isOn: Bool {
         didSet {
-            guard isOn != oldValue else { return }
+            UserDefaults.standard.set(!isOn, forKey: Self.mutedKey)
             isOn ? resume() : pause()
         }
     }
 
+    private static let mutedKey = "soundMuted"
     private let players: [AVAudioPlayer]
 
     init() {
+        isOn = !UserDefaults.standard.bool(forKey: Self.mutedKey)
         // mixWithOthers: Christmas music from another app keeps playing.
         try? AVAudioSession.sharedInstance().setCategory(.playback, options: .mixWithOthers)
         players = ["knaster-1", "knaster-2"].compactMap { name in

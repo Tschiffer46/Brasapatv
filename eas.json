@@ -1,8 +1,5 @@
 {
-  "cli": {
-    "version": ">= 16.0.0",
-    "appVersionSource": "remote"
-  },
+  "cli": { "version": ">= 16.0.0", "appVersionSource": "remote" },
   "build": {
     "production": {
       "distribution": "store",
@@ -13,30 +10,9 @@
         "buildConfiguration": "Release",
         "config": "brasa-tvos.yml"
       }
-    },
-    "telefon": {
-      "distribution": "store",
-      "autoIncrement": true,
-      "ios": {
-        "image": "macos-tahoe-26.4-xcode-26.4",
-        "scheme": "BrasaTelefon",
-        "buildConfiguration": "Release",
-        "config": "brasa-telefon.yml"
-      }
     }
   },
   "submit": {
-    "production": {
-      "ios": {
-        "ascAppId": "6851277385",
-        "bundleIdentifier": "se.agiletransition.brasa"
-      }
-    },
-    "telefon": {
-      "ios": {
-        "ascAppId": "6851277385",
-        "bundleIdentifier": "se.agiletransition.brasa"
-      }
-    }
+    "production": { "ios": { "ascAppId": "6851277385" } }
   }
 }
