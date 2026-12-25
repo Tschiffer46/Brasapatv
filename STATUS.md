@@ -1,6 +1,6 @@
 # Läget
 
-Uppdaterad 24 december 2026.
+Uppdaterad 25 december 2026.
 
 Appen är ute för intern test i TestFlight. Den är inte släppt i App Store.
 
@@ -10,7 +10,9 @@ Appen är ute för intern test i TestFlight. Den är inte släppt i App Store.
 | 6 | Julstrumpor med namn | Ersatt |
 | 7 | Fem tomtar framför strumporna | Ersatt, går ut 23 mars 2027 |
 | 8 | Banderoll och tio nissar i stället för strumporna | Ersatt, går ut 24 mars 2027 |
-| 9 | Ett andra varv med nya hyss, 163 sekunder i stället för 82 | **Ute för intern test**, går ut 24 mars 2027 |
+| 9 | Ett andra varv med nya hyss, 163 sekunder i stället för 82 | Ersatt, går att välja under tidigare versioner till 24 mars 2027 |
+| 11 (tv) | Jul och nyår utan inbakade namn, styrs från telefonen, nedräkning till tolvslaget | **Ute för intern test** |
+| 12 (iPhone) | Första telefonappen: tema, banderoll, namn och Prova tolvslaget | **Ute för intern test** |
 
 Filmerna i bygge 6 till 9 har namn på privatpersoner och finns därför inte här. Filmen
 i repot är brasan utan pynt, samma som i bygge 5.
@@ -44,7 +46,7 @@ inne i appen.
 ## Närmast
 
 1. En enkel tv-app och iPhone-app till nyårsafton, se [docs/appen.md](docs/appen.md).
-   Bygge 10 (iPhone) och 11 (Apple TV) är gjorda, signerade och kontrollerade med
-   `ship.sh --check`. De är inte skickade till Apple än.
+   Bygge 11 (Apple TV) och 12 (iPhone) är ute för intern test. Vännerna får dem efter
+   Apples granskning, som ska beställas senast den 28 december.
 2. Namn på produkten och ett privat repo, 25 december.
 3. Kontrollera eldklippets licens innan något säljs.

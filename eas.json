@@ -28,12 +28,14 @@
   "submit": {
     "production": {
       "ios": {
-        "ascAppId": "6851277385"
+        "ascAppId": "6851277385",
+        "bundleIdentifier": "se.agiletransition.brasa"
       }
     },
     "telefon": {
       "ios": {
-        "ascAppId": "6851277385"
+        "ascAppId": "6851277385",
+        "bundleIdentifier": "se.agiletransition.brasa"
       }
     }
   }
