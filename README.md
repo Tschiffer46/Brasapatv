@@ -1,3 +1,11 @@
+# Tevebrates innehåll, och den första brasan
+
+Här ligger **[årets händelser](innehall/README.md)**, listan som appen Tevebrate visar på
+nyårsfesten. Den går att ändra utan en ny version av appen.
+
+Resten är den första appen, en brasa för Apple TV. Den utvecklas inte här längre, men koden
+får ligga kvar.
+
 # Brasa
 
 En julbrasa för Apple TV. Ingen reklam, inget konto, inget nät: filmen och ljudet
