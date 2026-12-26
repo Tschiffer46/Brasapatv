@@ -1,5 +1,10 @@
 # Årets händelser i Tevebrate
 
+Här finns två listor. **[`v2/`](v2)** är den som gäller från bygge 19 av appen: längre texter, foton, och
+svenska, spanska och baskiska. Den byggs av ett skript ur appens eget repo och ändras inte för hand här.
+[`handelser.json`](handelser.json) läses av bygge 13 till 18 och ligger kvar för dem. Resten av sidan
+handlar om den.
+
 Appen Tevebrate visar årets händelser på en tavla under nyårsfesten. Texterna ligger i
 **[`handelser.json`](handelser.json)**. Ändras filen här får tv:n och telefonen den nya listan
 inom ungefär tjugo minuter, utan en ny version av appen.
