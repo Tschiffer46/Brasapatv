@@ -11,7 +11,7 @@
   "paralympics": {"month": 3, "sort": "sport", "figure": "skidor", "source": "paralympic.org/feature/milano-cortina-2026-history-para-cross-country, paralympic.org/feature/milano-cortina-2026-top-moments-day-1, norsk-tipping.no"},
   "spellemann": {"month": 3, "sort": "musik", "places": ["no/vest"], "figure": "skiva", "photo": {"file": "spellemann.jpg", "by": "Birgit Fostervold", "year": 2026, "licence": "CC BY-SA 4.0", "link": "https://commons.wikimedia.org/wiki/File:Tobias_Sten_2026-10.jpg"}, "source": "en.tono.no/her-er-vinnerne-av-spellemann-2025, snl.no/Tobias_Sten, kommunikasjon.ntb.no/pressemelding/19162284"},
   "varm-mars": {"month": 3, "sort": "natur", "places": ["no/trondelag", "no/vest", "no/nord"], "figure": "sol", "source": "met.no/nyhetsarkiv/mars-ble-rekordvarm, nrk.no/trondelag/rekordvarm-mars-i-trondelag-1.17831479"},
-  "trollstigen": {"month": 4, "sort": "natur", "places": ["no/vest"], "figure": "bil", "source": "nrk.no/mr/rekordtidleg-opning-av-trollstigen-1.17862198"},
+  "trollstigen": {"month": 4, "sort": "natur", "places": ["no/vest"], "figure": "bil", "photo": {"file": "trollstigen.jpg", "by": "Palickap", "year": 2018, "licence": "CC BY-SA 4.0", "link": "https://commons.wikimedia.org/wiki/File:Trollstigen_%2825%29.jpg"}, "source": "nrk.no/mr/rekordtidleg-opning-av-trollstigen-1.17862198"},
   "morstad-skatten": {"month": 4, "sort": "historia", "places": ["no/ost"], "figure": "mynt", "source": "nrk.no/innlandet/norgeshistoriens-storste-myntskatt-fra-vikingtiden-funnet-1.17864433"},
   "tusenlappen": {"month": 4, "sort": "samhalle", "figure": "mynt", "source": "nrk.no/nyheter/norges-bank-beholder-tusenlappen_-_-viktig-i-en-urolig-tid-1.17865347"},
   "hockeybronse": {"month": 5, "sort": "sport", "figure": "puck", "source": "dagbladet.no/sport/na-skal-vi-drikke-pils/84696644, svt.se/sport/ishockey/norska-jattesuccen-vm-brons-efter-seger-mot-kanada"},
@@ -47,10 +47,10 @@
 },
 "people": {
   "ousdal": {"month": 1, "sort": "kultur", "name": "Sverre Anker Ousdal", "born": 1944, "died": 2026, "photo": {"file": "ousdal.jpg", "by": "Fritz Solvang / DEXTRA Photo", "year": 2016, "licence": "CC BY 4.0", "link": "https://commons.wikimedia.org/wiki/File:Sverre_Anker_Ousdal.jpg"}, "source": "nrk.no/norge/sverre-anker-ousdal-er-dod-1.17713375, dagsavisen.no"},
-  "moseid": {"month": 5, "sort": "samhalle", "name": "Edvard Moseid", "born": 1945, "died": 2026, "source": "dagbladet.no/kjendis/edvard-moseid-er-dod/84666603, en.wikipedia.org/wiki/2026_in_Norway"},
+  "moseid": {"month": 5, "sort": "samhalle", "name": "Edvard Moseid", "born": 1945, "died": 2026, "source": "dagbladet.no/kjendis/edvard-moseid-er-dod/84666603, snl.no/Edvard_Moseid"},
   "sparboe": {"month": 6, "sort": "musik", "name": "Kirsti Sparboe", "born": 1946, "died": 2026, "source": "nrk.no/tromsogfinnmark/kirsti-sparboe-er-dod-1.17928092, snl.no/Kirsti_Sparboe"},
   "tufte": {"month": 7, "sort": "sport", "name": "Olaf Tufte", "born": 1976, "died": 2026, "source": "vg.no/sport/i/V65Oe3/olaf-tufte-er-doed, snl.no/Olaf_Tufte"},
   "astrid": {"month": 9, "sort": "kungligt", "name": "Prinsesse Astrid", "born": 1932, "died": 2026, "photo": {"file": "astrid.jpg", "by": "Aase Aaknes", "year": 2018, "licence": "CC BY-SA 4.0", "link": "https://commons.wikimedia.org/wiki/File:Princess_Astrid_IMC_2018.jpg"}, "source": "snl.no/Astrid_-_norsk_prinsesse, statsforvalteren.no/nb/nordland/nyheter/2026/09/prinsesse-astrid-er-dod"},
-  "eli-rygg": {"month": 10, "sort": "kultur", "name": "Eli Rygg", "born": 1955, "died": 2026, "photo": {"file": "eli-rygg.jpg", "by": "Skotten", "year": 2009, "licence": "CC BY-SA 3.0", "link": "https://commons.wikimedia.org/wiki/File:Eli_Rygg_Stena_Saga.jpg"}, "source": "klikk.no/underholdning/eli-rygg-er-dod-71-ar-gammel-7672276, en.wikipedia.org/wiki/2026_in_Norway"}
+  "eli-rygg": {"month": 10, "sort": "kultur", "name": "Eli Rygg", "born": 1955, "died": 2026, "photo": {"file": "eli-rygg.jpg", "by": "Skotten", "year": 2009, "licence": "CC BY-SA 3.0", "link": "https://commons.wikimedia.org/wiki/File:Eli_Rygg_Stena_Saga.jpg"}, "source": "klikk.no/underholdning/eli-rygg-er-dod-71-ar-gammel-7672276, tv2.no/underholdning/eli-rygg-er-dod/19326208"}
 }
 }
