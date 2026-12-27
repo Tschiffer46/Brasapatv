@@ -1,0 +1,22 @@
+{
+"events": {
+  "littler": {"month": 1, "sort": "sport", "places": ["gb/eng"], "figure": "prickar", "source": "bbc.co.uk/sport/darts/articles/cq5y28xg5z7o"},
+  "macclesfield": {"month": 1, "sort": "sport", "places": ["gb/eng"], "figure": "boll", "source": "bbc.co.uk/sport/football/live/czr43x12xnrt"},
+  "coast-path": {"month": 3, "sort": "natur", "places": ["gb/eng"], "figure": "sko", "source": "bbc.co.uk/news/articles/cy0dxexdd8xo"},
+  "nude-organist": {"month": 4, "sort": "roligt", "places": ["gb/wls"], "figure": "not", "source": "bbc.co.uk/news/articles/cpvxe049zwpo"},
+  "sub-two": {"month": 4, "sort": "sport", "places": ["gb/eng"], "figure": "nummerlapp", "source": "bbc.co.uk/sport/athletics/articles/crm1m7e0zwzo"},
+  "mcilroy": {"month": 4, "sort": "sport", "places": ["gb/nir"], "figure": "flagga", "source": "golfpass.com/travel-advisor/articles/rory-mcilroy-back-to-back-masters-champion, pgatour.com/player/28237/rory-mcilroy/career"},
+  "attenborough": {"month": 5, "sort": "natur", "figure": "fjaril", "source": "bbc.co.uk/news/articles/cq5pwz743j9o, nhm.ac.uk/discover/news/2026/may/new-species-named-after-david-attenborough-to-celebrate-his-100-birthday.html"},
+  "mile": {"month": 7, "sort": "sport", "places": ["gb/sct"], "figure": "sko", "source": "bbc.co.uk/sport/athletics/articles/cx2jl1wge2po, glasgow2026.com/news/4552333"},
+  "tardis": {"month": 7, "sort": "kungligt", "places": ["gb/sct"], "figure": "dorr", "source": "news.stv.tv/west-central/king-and-queen-emerge-from-tardis-in-commonwealth-games-opening-ceremony, glasgow2026.com/news/4543947"},
+  "rein-me-in": {"month": 7, "sort": "musik", "places": ["gb/eng"], "figure": "skiva", "source": "bbc.co.uk/news/articles/cly8r2p27lzo"},
+  "fleadh": {"month": 8, "sort": "musik", "places": ["gb/nir"], "figure": "not", "source": "irishnews.com/news/northern-ireland (hopes-belfast-fleadh-success, 9 dec), irishtimes.com/culture/2026/08/05, belfastcity.gov.uk/news"},
+  "bayeux": {"month": 9, "sort": "historia", "places": ["gb/eng"], "figure": "skepp", "source": "bbc.co.uk/news/articles/c158k4p22xwo, bbc.co.uk/news/articles/cly9r54e5r4o, bbc.co.uk/news/articles/cwvgrle6dx2lo"},
+  "kane": {"month": 10, "sort": "sport", "places": ["gb/eng"], "figure": "pokal", "source": "theguardian.com/football/2026/oct/26, bbc.co.uk/sport/football/articles/cwg7lm9924kyo"},
+  "all-blacks": {"month": 11, "sort": "sport", "places": ["gb/wls"], "figure": "troja", "source": "nbcsports.com/rugby/news/wales-stuns-all-blacks-35-28-for-the-first-time-in-73-years, rugby.com.au/news/inspired-wales-end-73year-wait-by-beating-all-blacks-20261114"},
+  "last-christmas": {"month": 12, "sort": "musik", "places": ["gb/eng"], "figure": "snoflinga", "source": "officialcharts.com/chart-news/wham-last-christmas-number-1-2026, thepinknews.com/2026/12/25"}
+},
+"people": {
+
+}
+}
