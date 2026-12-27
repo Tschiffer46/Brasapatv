@@ -27,27 +27,27 @@
   "vainio": {"month": 8, "sort": "sport", "figure": "nummerlapp", "source": "yle.fi/a/74-20241382, yle.fi/a/74-20260278"},
   "kosonen": {"month": 8, "sort": "sport", "places": ["fi/lounais"], "figure": "medalj", "source": "mtvuutiset.fi/artikkeli/9377008, yle.fi/a/74-20260278, sttinfo.fi/tiedote/72301906"},
   "juna-ruotsiin": {"month": 8, "sort": "samhalle", "places": ["fi/pohjoinen"], "figure": "tag", "source": "yle.fi/a/74-20240125, svt.se/nyheter/uutiset (10.8.2026)"},
-  "joulupukin-koti": {"month": 8, "sort": "roligt", "places": ["fi/pohjoinen"], "figure": "snoflinga", "source": "yle.fi/a/74-20243804"},
+  "joulupukin-koti": {"month": 8, "sort": "roligt", "places": ["fi/pohjoinen"], "figure": "snoflinga", "source": "yle.fi/a/74-20243804, arctictoday.com (31.8.2026)"},
   "lentopallo": {"month": 9, "sort": "sport", "figure": "boll", "source": "kaleva.fi/13684042, flashscore.com (26.9.2026), yle.fi/a/74-20260278"},
   "hopea-aarre": {"month": 9, "sort": "historia", "places": ["fi/hame"], "figure": "mynt", "source": "yle.fi/a/74-20244974, medievalists.net (30.11.2026), livescience.com"},
   "fuuga": {"month": 10, "sort": "musik", "places": ["fi/lounais"], "figure": "not", "source": "sttinfo.fi/tiedote/72456471 (Hartela), yle.fi/a/74-20251229"},
   "lapin-sota": {"month": 10, "sort": "kultur", "figure": "filmrulle", "source": "sttinfo.fi/tiedote/72614577 (Nordisk Film), klangi.fi"},
   "norppa": {"month": 10, "sort": "natur", "places": ["fi/ita", "fi/kaakko"], "figure": "isbit", "source": "yle.fi/a/74-20254269 (Metsähallitus)"},
   "pentulive": {"month": 10, "sort": "roligt", "figure": "hund", "source": "yle.fi/a/74-20252890, yle.fi/a/74-20252833"},
-  "finlandia-palkinto": {"month": 11, "sort": "kultur", "figure": "bock", "source": "yle.fi/a/74-20255511"},
-  "lumpeenlehti": {"month": 11, "sort": "natur", "figure": "isbit", "source": "thursd.com (14.11.2026)"},
+  "finlandia-palkinto": {"month": 11, "sort": "kultur", "figure": "bock", "source": "yle.fi/a/74-20255511, mtvuutiset.fi/artikkeli/9426686 (STT)"},
+  "lumpeenlehti": {"month": 11, "sort": "natur", "figure": "isbit", "source": "thursd.com (14.11.2026), popsci.com (15.12.2026)"},
   "suurlahetysto": {"month": 11, "sort": "roligt", "figure": "dorr", "source": "yle.fi/a/74-20256307, sbs.com.au (12.11.2026)"},
-  "linnan-juhlat": {"month": 12, "sort": "samhalle", "places": ["fi/uusimaa"], "figure": "flagga", "source": "sttinfo.fi/tiedote/72563786 (Yle), linnanjuhlat.fi/linnan-juhlat-2026, yle.fi/a/74-20260560"},
+  "linnan-juhlat": {"month": 12, "sort": "samhalle", "places": ["fi/uusimaa"], "figure": "flagga", "source": "sttinfo.fi/tiedote/72563786 (Yle), kaleva.fi/galleriat/13792541, yle.fi/a/74-20260560"},
   "poliisiporo": {"month": 12, "sort": "roligt", "places": ["fi/pohjoinen"], "figure": "visselpipa", "source": "yle.fi/a/74-20262923, yle.fi/a/74-20263125"},
   "joulutori": {"month": 12, "sort": "samhalle", "places": ["fi/uusimaa"], "figure": "kasse", "source": "sttinfo.fi/tiedote/72616080, sttinfo.fi/tiedote/71710963 (Helsingin tapahtumasäätiö)"}
 },
 "people": {
   "nurmesniemi": {"month": 4, "name": "Vuokko Nurmesniemi", "born": 1930, "died": 2026, "source": "yle.fi/a/74-20221579, mtvuutiset.fi/artikkeli/9326838"},
   "pulliainen": {"month": 5, "name": "Esa Pulliainen", "born": 1957, "died": 2026, "source": "yle.fi/a/74-20229004, kaleva.fi/13519436"},
-  "arvi-lind": {"month": 6, "name": "Arvi Lind", "born": 1940, "died": 2026, "source": "mtvuutiset.fi/artikkeli/9350484, thatericalper.com"},
+  "arvi-lind": {"month": 6, "name": "Arvi Lind", "born": 1940, "died": 2026, "source": "mtvuutiset.fi/artikkeli/9350484, kaleva.fi/13530541 (STT), thatericalper.com"},
   "eeva-kilpi": {"month": 6, "name": "Eeva Kilpi", "born": 1928, "died": 2026, "source": "sttinfo.fi/tiedote/72168698 (WSOY), kaleva.fi/13559954"},
   "seela-sella": {"month": 9, "name": "Seela Sella", "born": 1936, "died": 2026, "source": "kaleva.fi/13686328 (STT), mtvuutiset.fi/artikkeli/9399550"},
-  "airisto": {"month": 11, "name": "Lenita Airisto", "born": 1937, "died": 2026, "source": "yle.fi/a/74-20255926, en.wikipedia.org/wiki/Lenita_Airisto"},
+  "airisto": {"month": 11, "name": "Lenita Airisto", "born": 1937, "died": 2026, "source": "yle.fi/a/74-20255926, seura.fi/viihde/julkkikset/peloton-lenita-airisto-on-kuollut"},
   "saaristo": {"month": 12, "name": "Anneli Saaristo", "born": 1949, "died": 2026, "source": "yle.fi/a/74-20264017, mtvuutiset.fi/artikkeli/9439528"}
 }
 }
