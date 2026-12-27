@@ -1,4 +1,4 @@
-# Reads the list of events the way the app does. Something wrong here stops
+# Reads the lists of events the way the apps do. Something wrong here stops
 # nobody's TV: the apps keep the list they have.
 name: Årets händelser
 on:
@@ -16,8 +16,4 @@ jobs:
         working-directory: innehall
     steps:
       - uses: actions/checkout@v4
-        with:
-          fetch-depth: 2
-      - run: |
-          git show HEAD~1:innehall/handelser.json > /tmp/forut.json 2>/dev/null || true
-          python3 kontroll.py /tmp/forut.json
+      - run: python3 bygg.py --kolla
