@@ -1,4 +1,22 @@
 {
-"events": {},
-"people": {}
+"events": {
+  "glimt-city": {"month": 1, "sort": "sport", "places": ["no/nord"], "figure": "boll", "source": "rte.ie/sport/soccer/2026/0120/1554119-shock-in-the-arctic-as-bodo-glimt-outclass-man-city, highnorthnews.com, flashscore.com"},
+  "eitrem": {"month": 1, "sort": "sport", "figure": "termometer", "source": "skoyteforbundet.no/nyheter/2026/oscarstatuetten-2026-tildeles-sander-eitrem"},
+  "klabo": {"month": 2, "sort": "sport", "places": ["no/trondelag"], "figure": "skidor", "source": "npr.org/2026/02/21/nx-s1-5722280, dagbladet.no/sport/seks-av-seks/84269460"},
+  "affeksjonsverdi": {"month": 3, "sort": "kultur", "places": ["no/ost"], "figure": "filmrulle", "source": "snl.no/Affeksjonsverdi_-_film, yahoo.com/entertainment/movies/articles/oscars-norway-wins-first-international-021713721.html, nrk.no/kultur"},
+  "trollstigen": {"month": 4, "sort": "natur", "places": ["no/vest"], "figure": "bil", "source": "nrk.no/mr/rekordtidleg-opning-av-trollstigen-1.17862198"},
+  "morstad-skatten": {"month": 4, "sort": "historia", "places": ["no/ost"], "figure": "mynt", "source": "nrk.no/innlandet/norgeshistoriens-storste-myntskatt-fra-vikingtiden-funnet-1.17864433"},
+  "hockeybronse": {"month": 5, "sort": "sport", "figure": "puck", "source": "dagbladet.no/sport/na-skal-vi-drikke-pils/84696644, svt.se/sport/ishockey/norska-jattesuccen-vm-brons-efter-seger-mot-kanada"},
+  "brasil": {"month": 7, "sort": "sport", "figure": "boll", "source": "skysports.com/football/brazil-vs-norway/report/549856, thelocal.no/20260714"},
+  "hvalross": {"month": 7, "sort": "roligt", "places": ["no/nord"], "figure": "fraga", "source": "tv2.no/nyheter/hvalross-stanset-trafikken-den-hogg-mot-bilen/19070860"},
+  "dyreparken": {"month": 7, "sort": "samhalle", "places": ["no/sor"], "figure": "ballonger", "source": "nettavisen.no/dyreparken-i-kristiansand, apress.no/nyheter/dyreparken-slo-ny-besoksrekord, nrk.no/sorlandet/rekordbesok-i-dyreparken-1.17959745"},
+  "haugset": {"month": 8, "sort": "sport", "places": ["no/trondelag"], "figure": "troja", "source": "snl.no/Sigrid_Ytterhus_Haugset, nbcsports.com/cycling, cyclingweekly.com"}
+},
+"people": {
+  "ousdal": {"month": 1, "sort": "kultur", "name": "Sverre Anker Ousdal", "born": 1944, "died": 2026, "source": "nrk.no/norge/sverre-anker-ousdal-er-dod-1.17713375, dagsavisen.no"},
+  "moseid": {"month": 5, "sort": "samhalle", "name": "Edvard Moseid", "born": 1945, "died": 2026, "source": "dagbladet.no/kjendis/edvard-moseid-er-dod/84666603, en.wikipedia.org/wiki/2026_in_Norway"},
+  "sparboe": {"month": 6, "sort": "musik", "name": "Kirsti Sparboe", "born": 1946, "died": 2026, "source": "nrk.no/tromsogfinnmark/kirsti-sparboe-er-dod-1.17928092, snl.no/Kirsti_Sparboe"},
+  "tufte": {"month": 7, "sort": "sport", "name": "Olaf Tufte", "born": 1976, "died": 2026, "source": "vg.no/sport/i/V65Oe3/olaf-tufte-er-doed, snl.no/Olaf_Tufte"},
+  "eli-rygg": {"month": 10, "sort": "kultur", "name": "Eli Rygg", "born": 1955, "died": 2026, "source": "klikk.no/underholdning/eli-rygg-er-dod-71-ar-gammel-7672276, en.wikipedia.org/wiki/2026_in_Norway"}
+}
 }
