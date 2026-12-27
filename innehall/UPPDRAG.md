@@ -3,7 +3,8 @@
 Så här startar du en agent från telefonen:
 
 1. Öppna **claude.ai/code** och starta en ny session.
-2. Välj repot **Tschiffer46/Brasapatv**.
+2. Välj repot **Tschiffer46/Brasapatv**, och en miljö med full nätverksåtkomst. Med begränsat nätverk kan agenten varken
+   läsa källorna eller hämta foton.
 3. Klistra in ett av uppdragen nedan.
 4. När agenten är klar finns en pull request. Läs igenom den och slå ihop den, så är nyheterna på tavlan
    inom ungefär tjugo minuter.
