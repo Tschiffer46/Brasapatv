@@ -1,4 +1,28 @@
 {
-"events": {},
-"people": {}
+"events": {
+  "oulu": {"month": 1, "sort": "kultur", "places": ["fi/pohjoinen"], "figure": "ballonger", "source": "sttinfo.fi/tiedote/71744930 (Oulun kulttuurisäätiö, Oulu2026)"},
+  "minkkinen": {"month": 2, "sort": "sport", "places": ["fi/keski"], "figure": "skidor", "source": "yle.fi/a/74-20210436, yle.fi/a/74-20211901"},
+  "leijonat-pronssi": {"month": 2, "sort": "sport", "figure": "puck", "source": "nhl.com/fi/news/suomelle-viides-mitali-nhl-olympialaisissa, yle.fi/a/74-20260278"},
+  "nokittelu": {"month": 4, "sort": "roligt", "places": ["fi/kaakko"], "figure": "tavla", "source": "yle.fi/a/74-20220970, esaimaa.fi/paikalliset/9382682"},
+  "liekinheitin": {"month": 5, "sort": "musik", "figure": "spark", "source": "eurovision.com (Linda Lampenius x Pete Parkkonen), mtvuutiset.fi/artikkeli/9339542, yle.fi/a/74-20225715"},
+  "mm-kulta": {"month": 5, "sort": "sport", "figure": "pokal", "source": "nhl.com/fi/news/suomen-maailmanmestaruus-kruunasi-mm-kisat, yle.fi/a/74-20260278"},
+  "eukonkanto": {"month": 7, "sort": "roligt", "places": ["fi/ita"], "figure": "stovlar", "source": "eukonkanto.fi (4.7.2026)"},
+  "tango": {"month": 7, "sort": "musik", "places": ["fi/pohjanmaa"], "figure": "krona", "source": "sttinfo.fi/tiedote/72192465, yle.fi/t/18-216668"},
+  "heliovaara": {"month": 7, "sort": "sport", "figure": "boll", "source": "skysports.com/tennis/news/12040/13562549, yle.fi/a/74-20260278"},
+  "pajari": {"month": 8, "sort": "sport", "places": ["fi/keski"], "figure": "ratt", "source": "sectorallyfinland.fi (2.8.2026), yle.fi/a/74-20260278"},
+  "eput": {"month": 8, "sort": "musik", "places": ["fi/hame"], "figure": "skiva", "source": "mtvuutiset.fi/artikkeli/9375554, yle.fi/a/74-20238721, rumba.fi"},
+  "vainio": {"month": 8, "sort": "sport", "figure": "nummerlapp", "source": "yle.fi/a/74-20241382, yle.fi/a/74-20260278"},
+  "fuuga": {"month": 10, "sort": "musik", "places": ["fi/lounais"], "figure": "not", "source": "sttinfo.fi/tiedote/72456471 (Hartela), yle.fi/a/74-20251229"},
+  "lapin-sota": {"month": 10, "sort": "kultur", "figure": "filmrulle", "source": "sttinfo.fi/tiedote/72614577 (Nordisk Film), klangi.fi"},
+  "norppa": {"month": 10, "sort": "natur", "places": ["fi/ita", "fi/kaakko"], "figure": "isbit", "source": "yle.fi/a/74-20254269 (Metsähallitus)"}
+},
+"people": {
+  "nurmesniemi": {"month": 4, "name": "Vuokko Nurmesniemi", "born": 1930, "died": 2026, "source": "yle.fi/a/74-20221579, mtvuutiset.fi/artikkeli/9326838"},
+  "pulliainen": {"month": 5, "name": "Esa Pulliainen", "born": 1957, "died": 2026, "source": "yle.fi/a/74-20229004, kaleva.fi/13519436"},
+  "arvi-lind": {"month": 6, "name": "Arvi Lind", "born": 1940, "died": 2026, "source": "mtvuutiset.fi/artikkeli/9350484, thatericalper.com"},
+  "eeva-kilpi": {"month": 6, "name": "Eeva Kilpi", "born": 1928, "died": 2026, "source": "sttinfo.fi/tiedote/72168698 (WSOY), kaleva.fi/13559954"},
+  "seela-sella": {"month": 9, "name": "Seela Sella", "born": 1936, "died": 2026, "source": "kaleva.fi/13686328 (STT), mtvuutiset.fi/artikkeli/9399550"},
+  "airisto": {"month": 11, "name": "Lenita Airisto", "born": 1937, "died": 2026, "source": "yle.fi/a/74-20255926, en.wikipedia.org/wiki/Lenita_Airisto"},
+  "saaristo": {"month": 12, "name": "Anneli Saaristo", "born": 1949, "died": 2026, "source": "yle.fi/a/74-20264017, mtvuutiset.fi/artikkeli/9439528"}
+}
 }
