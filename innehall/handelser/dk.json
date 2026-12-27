@@ -1,4 +1,19 @@
 {
-"events": {},
+"events": {
+  "dk-haandbold": {"month": 2, "sort": "sport", "figure": "pokal", "source": "ehfcl.eurohandball.com/news/en/after-14-years-denmark-are-ehf-euro-champions-again, srf.ch/sport (34-27-sieg-ueber-deutschland), lex.dk/EM_i_håndbold_for_mænd_2026"},
+  "thorup": {"month": 2, "sort": "sport", "figure": "medalj", "source": "sn.dk/art6516011, flashscore.com (jorrit-bergsma), lex.dk/Danmarks_trup_til_vinter-OL_i_2026"},
+  "mgp": {"month": 2, "sort": "musik", "places": ["dk/syd", "dk/nord"], "figure": "mikrofon", "source": "dr.dk/nyheder/indland/anna-frida-vinder-mgp-2026"},
+  "storstroem": {"month": 3, "sort": "samhalle", "places": ["dk/sjaelland"], "figure": "bro", "source": "fdm.dk/nyheder (diskret-aabning-af-ny-kaempebro), dr.dk/nyheder/indland/kronprinsen-indvier-ny-bro-i-dag, sn.dk/art6523039"},
+  "dannebroge": {"month": 4, "sort": "historia", "places": ["dk/sjaelland"], "figure": "ankare", "source": "vikingeskibsmuseet.dk/en/news/flagship-dannebroge-found-225-years-after-battle-of-copenhagen"},
+  "roldskatten": {"month": 4, "sort": "historia", "places": ["dk/nord"], "figure": "ringar", "source": "videnskab.dk/kultur-samfund/stor-guldskat-fra-vikingetiden-fundet-i-nordjylland, via.ritzau.dk/pressemeddelelse/15161800 (Nationalmuseet)"},
+  "agf": {"month": 5, "sort": "sport", "places": ["dk/midt"], "figure": "halsduk", "source": "flashscore.com (superliga-agf-cruise-past-bitter-rivals), sport.tv2.dk/live/fodbold/2026-05-10-agf-er-dansk-mester, lex.dk/AGF"},
+  "giro": {"month": 5, "sort": "sport", "figure": "troja", "source": "giroditalia.it/en/news/vingegaard-a-giant-in-pink, lex.dk/Giro_d'Italia_2026"},
+  "regering": {"month": 6, "sort": "politik", "figure": "val", "source": "lex.dk/Regeringen_Mette_Frederiksen_III"},
+  "groen-troeje": {"month": 7, "sort": "sport", "figure": "troja", "source": "dhnet.be/sports/cyclisme/tour-de-france/2026/07/26 (Belga), cyclingnews.com (monster-mountain-effort-seals)"},
+  "isabella": {"month": 8, "sort": "kungligt", "figure": "krona", "source": "sn.dk/art6616463 (Ritzau), sn.dk/art6594412 (Ritzau)"},
+  "terrassen": {"month": 8, "sort": "historia", "places": ["dk/nord"], "figure": "mynt", "source": "sn.dk/art6632574 (Ritzau), archaeologymag.com/2026/09/18-5-kg-viking-silver-hoard-found-in-denmark"},
+  "kvinde-ukendt": {"month": 9, "sort": "kultur", "figure": "filmrulle", "source": "altinget.dk/navnenyt/dansk-film-vinder-guldloeven-i-venedig, srf.ch/news (goldener-loewe-fuer-daenische-regisseurin), dfi.dk/nyheder/staerk-internationalt-aar-dansk-film"},
+  "menneskeskabt": {"month": 12, "sort": "kultur", "figure": "bocker", "source": "dsn.dk/nyheder-og-arrangementer/menneskeskabt-er-aarets-ord-2026, altinget.dk/artikel/her-er-aarets-ord-2026"}
+},
 "people": {}
 }
